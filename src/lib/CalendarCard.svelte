@@ -39,9 +39,9 @@
 	}
 </script>
 
-<div class="h-full flex flex-col p-3 sm:p-4 rounded-lg" style="background-color: {backgroundColor};">
-	<div class="text-base sm:text-lg font-semibold mb-3" style="color: {textColor};">{title}</div>
-	<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-auto">
+<div class="h-full flex flex-col p-4 rounded-lg" style="background-color: {backgroundColor};">
+	<div class="text-lg font-semibold mb-3" style="color: {textColor};">{title}</div>
+	<div class="grid grid-cols-2 gap-2 mt-auto">
 		<a
 			href={appleUrl}
 			target="_blank"
