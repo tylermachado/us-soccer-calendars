@@ -19,7 +19,7 @@ const DIR_PATH = 'public/nwsl';
 /**
  * @typedef {Object} Club
  * @property {string} abbreviation
- * @property {string} fullname
+ * @property {string} club
  * @property {string} shortname
  * @property {string} slug
  */
@@ -131,7 +131,7 @@ async function generateNWSL() {
         /** @type {MatchData} */
         const matchData = {};
         matchData.uid = match.id + '@nwslsoccer.com';
-        matchData.calName = club.fullname;
+        matchData.calName = club.club;
         matchData.title = club.shortname + (isHome ? ' vs ' : ' @ ') + getClubName(opponent);
         matchData.location = match.venue;
         matchData.description = '🏆 NWSL' + (match.broadcasters.length ? '\n📺 Watch: ' + match.broadcasters.join(', ') : '');

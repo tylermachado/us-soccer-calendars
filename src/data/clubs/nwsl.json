@@ -1,146 +1,130 @@
 [
   {
-    "club": "Angel City",
+    "club": "Angel City FC",
     "abbreviation": "LA",
-    "fullname": "Angel City FC",
     "shortname": "Angel City",
     "slug": "angel-city-fc-nwsl",
     "primaryColor": "#F1B1A5",
     "secondaryColor": "#000000"
   },
   {
-    "club": "Bay",
+    "club": "Bay FC",
     "abbreviation": "BAY",
-    "fullname": "Bay FC",
     "shortname": "Bay FC",
     "slug": "bay-fc-nwsl",
-    "primaryColor": "#0D2032",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#F9423A",
+    "secondaryColor": "#051C2C"
   },
   {
-    "club": "Boston",
+    "club": "Boston Legacy FC",
     "abbreviation": "BOS",
-    "fullname": "Boston Legacy FC",
-    "shortname": "Boston Legacy",
+    "shortname": "Legacy",
     "slug": "boston-legacy-fc-nwsl",
     "primaryColor": "#37E882",
     "secondaryColor": "#000000"
   },
   {
-    "club": "Chicago",
+    "club": "Chicago Stars FC",
     "abbreviation": "CHI",
-    "fullname": "Chicago Stars FC",
-    "shortname": "Chicago Stars",
+    "shortname": "Stars",
     "slug": "chicago-stars-fc-nwsl",
-    "primaryColor": "#3AB5E8",
-    "secondaryColor": "#000000"
+    "primaryColor": "#00A3E0",
+    "secondaryColor": "#0C2340"
   },
   {
-    "club": "Denver",
+    "club": "Denver Summit FC",
     "abbreviation": "DEN",
-    "fullname": "Denver Summit FC",
-    "shortname": "Denver Summit",
+    "shortname": "Summit",
     "slug": "denver-summit-fc-nwsl",
-    "primaryColor": "#20604E",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#F6BE00",
+    "secondaryColor": "#1D6960"
   },
   {
-    "club": "Gotham",
+    "club": "Gotham FC",
     "abbreviation": "GFC",
-    "fullname": "Gotham FC",
-    "shortname": "Gotham FC",
+    "shortname": "Gotham",
     "slug": "gotham-fc-nwsl",
-    "primaryColor": "#A9F1FD",
+    "primaryColor": "#9ADBE8",
     "secondaryColor": "#000000"
   },
   {
-    "club": "Houston",
+    "club": "Houston Dash",
     "abbreviation": "HOU",
-    "fullname": "Houston Dash",
-    "shortname": "Houston Dash",
+    "shortname": "Dash",
     "slug": "houston-dash-nwsl",
     "primaryColor": "#FF6900",
     "secondaryColor": "#000000"
   },
   {
-    "club": "Kansas City",
+    "club": "Kansas City Current",
     "abbreviation": "KC",
-    "fullname": "Kansas City Current",
-    "shortname": "KC Current",
+    "shortname": "Current",
     "slug": "kansas-city-current-nwsl",
     "primaryColor": "#62CBC9",
-    "secondaryColor": "#000000"
+    "secondaryColor": "#CB333B"
   },
   {
-    "club": "Louisville",
+    "club": "Racing Louisville FC",
     "abbreviation": "LOU",
-    "fullname": "Racing Louisville FC",
-    "shortname": "Racing Louisville",
+    "shortname": "Racing",
     "slug": "racing-louisville-fc-nwsl",
     "primaryColor": "#C5B5F2",
-    "secondaryColor": "#000000"
+    "secondaryColor": "#1E1A34"
   },
   {
-    "club": "North Carolina",
+    "club": "North Carolina Courage",
     "abbreviation": "NC",
-    "fullname": "North Carolina Courage",
-    "shortname": "NC Courage",
+    "shortname": "Courage",
     "slug": "north-carolina-courage-nwsl",
-    "primaryColor": "#00416B",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#B3A369",
+    "secondaryColor": "#01426A"
   },
   {
-    "club": "Orlando",
+    "club": "Orlando Pride SC",
     "abbreviation": "ORL",
-    "fullname": "Orlando Pride SC",
-    "shortname": "Orlando Pride",
+    "shortname": "Pride",
     "slug": "orlando-pride-sc-nwsl",
-    "primaryColor": "#401E59",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#00B5E2",
+    "secondaryColor": "#5F249F"
   },
   {
-    "club": "Portland",
+    "club": "Portland Thorns FC",
     "abbreviation": "POR",
-    "fullname": "Portland Thorns FC",
-    "shortname": "Portland Thorns",
+    "shortname": "Thorns",
     "slug": "portland-thorns-fc-nwsl",
-    "primaryColor": "#99242B",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#EF3340",
+    "secondaryColor": "#010101"
   },
   {
-    "club": "San Diego",
+    "club": "San Diego Wave FC",
     "abbreviation": "SD",
-    "fullname": "San Diego Wave FC",
-    "shortname": "San Diego Wave",
+    "shortname": "Wave",
     "slug": "san-diego-wave-fc-nwsl",
     "primaryColor": "#FC1896",
-    "secondaryColor": "#000000"
+    "secondaryColor": "#041E42"
   },
   {
-    "club": "Seattle",
+    "club": "Seattle Reign FC",
     "abbreviation": "SEA",
-    "fullname": "Seattle Reign FC",
-    "shortname": "Seattle Reign",
+    "shortname": "Reign",
     "slug": "seattle-reign-fc-nwsl",
-    "primaryColor": "#292431",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#D6A461",
+    "secondaryColor": "#2E407A"
   },
   {
-    "club": "Utah",
+    "club": "Utah Royals",
     "abbreviation": "UTA",
-    "fullname": "Utah Royals",
-    "shortname": "Utah Royals",
+    "shortname": "Royals",
     "slug": "utah-royals-fc-nwsl",
-    "primaryColor": "#0E1735",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#FFB81C",
+    "secondaryColor": "#13294B"
   },
   {
-    "club": "Washington",
+    "club": "Washington Spirit",
     "abbreviation": "WAS",
-    "fullname": "Washington Spirit",
-    "shortname": "Washington Spirit",
+    "shortname": "Spirit",
     "slug": "washington-spirit-nwsl",
-    "primaryColor": "#003A40",
-    "secondaryColor": "#FFFFFF"
+    "primaryColor": "#EDE939",
+    "secondaryColor": "#003A40"
   }
 ]

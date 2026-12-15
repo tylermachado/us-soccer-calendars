@@ -90,15 +90,15 @@
 				{@const httpUrl = `${BASE_PATH}/nwsl/${club.abbreviation}.ics`}
 				{@const webcalUrl = host ? `webcal://${host}${httpUrl}` : httpUrl}
 				<CalendarCard
-					title={club.fullname}
+					title={club.club}
 					appleUrl={webcalUrl}
 					googleUrl={`https://calendar.google.com/calendar/u/0/r?cid=${encodeURIComponent(webcalUrl)}`}
-					outlookUrl={`https://outlook.office.com/calendar/addfromweb?url=${encodeURIComponent(httpUrl)}&name=${encodeURIComponent(club.fullname + ' Schedule')}`}
+					outlookUrl={`https://outlook.office.com/calendar/addfromweb?url=${encodeURIComponent(httpUrl)}&name=${encodeURIComponent(club.club + ' Schedule')}`}
 					downloadUrl={httpUrl}
 					downloadFilename={`${club.abbreviation}.ics`}
-					appleTitle={`Add ${club.fullname} to Apple Calendar`}
-					googleTitle={`Add ${club.fullname} to Google Calendar`}
-					outlookTitle={`Add ${club.fullname} to Outlook`}
+					appleTitle={`Add ${club.club} to Apple Calendar`}
+					googleTitle={`Add ${club.club} to Google Calendar`}
+					outlookTitle={`Add ${club.club} to Outlook`}
 					downloadTitle="Download calendar file"
 					colors={[club.primaryColor, club.secondaryColor]}
 				/>
