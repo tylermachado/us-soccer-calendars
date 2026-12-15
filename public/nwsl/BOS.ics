@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Boston Legacy FC
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:811c1c1d-1a17-43d9-b2d5-fefcd90697af@nwslsoccer.com
+SUMMARY:Boston Legacy @ Houston Dash
+DTSTAMP:20261215T224405Z
+DTSTART:20270213T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-houston-dash-202
+	7-02-13
+LOCATION:Shell Energy Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e1e699fc-9351-4bfc-ba56-853db331f886@nwslsoccer.com
+SUMMARY:Boston Legacy @ Orlando Pride
+DTSTAMP:20261215T224405Z
+DTSTART:20270220T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-orlando-pride-sc
+	-2027-02-19
+LOCATION:Inter.co Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:84721567-1057-43ff-a1c1-2e4afd1dd755@nwslsoccer.com
+SUMMARY:Boston Legacy vs Utah Royals
+DTSTAMP:20261215T224405Z
+DTSTART:20270313T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-boston-legacy-fc-2027
+	-03-13
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:6318d0f8-8ab2-4b35-b186-e6af9ea01159@nwslsoccer.com
+SUMMARY:Boston Legacy @ NC Courage
+DTSTAMP:20261215T224405Z
+DTSTART:20270320T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-north-carolina-c
+	ourage-2027-03-20
+LOCATION:First Horizon Stadium at WakeMed Soccer Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b8c4c9-851b-4c07-b28f-efbf1bfb3c4b@nwslsoccer.com
+SUMMARY:Boston Legacy vs KC Current
+DTSTAMP:20261215T224405Z
+DTSTART:20270327T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-boston-legacy
+	-fc-2027-03-27
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f84b10df-0024-4e14-a7d7-6fe22c1a9ea1@nwslsoccer.com
+SUMMARY:Boston Legacy @ Gotham FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270403T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-gotham-fc-2027-0
+	4-03
+LOCATION:Sports Illustrated Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c685b4df-097e-4817-b417-5c2fc69f9e84@nwslsoccer.com
+SUMMARY:Boston Legacy vs Racing Louisville
+DTSTAMP:20261215T224405Z
+DTSTART:20270406T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-boston-legac
+	y-fc-2027-04-06
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:26edffa1-4828-48c8-b2e1-2e35c69bc9f5@nwslsoccer.com
+SUMMARY:Boston Legacy vs Seattle Reign
+DTSTAMP:20261215T224405Z
+DTSTART:20270411T160000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-boston-legacy-fc
+	-2027-04-11
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:52ed4691-ce6f-4e8b-a7e6-b9690e264d84@nwslsoccer.com
+SUMMARY:Boston Legacy @ Angel City
+DTSTAMP:20261215T224405Z
+DTSTART:20270501T023000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-angel-city-fc-20
+	27-04-30
+LOCATION:BMO Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0836e191-94a9-4a42-ab97-0110a6893643@nwslsoccer.com
+SUMMARY:Boston Legacy @ KC Current
+DTSTAMP:20261215T224405Z
+DTSTART:20270505T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-kansas-city-curr
+	ent-2027-05-04
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2d2c5673-515f-4823-9fa3-1613dd6e1e80@nwslsoccer.com
+SUMMARY:Boston Legacy vs Gotham FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270508T170000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
+URL:https://www.nwslsoccer.com/matches/gotham-fc-at-boston-legacy-fc-2027-0
+	5-08
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:9529ea71-0594-438e-9b9f-9ff002fd7a29@nwslsoccer.com
+SUMMARY:Boston Legacy vs San Diego Wave
+DTSTAMP:20261215T224405Z
+DTSTART:20270516T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-boston-legacy-f
+	c-2027-05-16
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:47eb7ce7-b5fe-4a47-81ce-3476b3c75c8d@nwslsoccer.com
+SUMMARY:Boston Legacy vs Washington Spirit
+DTSTAMP:20261215T224405Z
+DTSTART:20270523T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/washington-spirit-at-boston-legacy-f
+	c-2027-05-23
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:a2ae714c-0220-4162-aa24-01f6544dcffd@nwslsoccer.com
+SUMMARY:Boston Legacy @ Seattle Reign
+DTSTAMP:20261215T224405Z
+DTSTART:20270530T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-seattle-reign-fc
+	-2027-05-30
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:455cf334-5b9a-43e4-b83d-809cf812057e@nwslsoccer.com
+SUMMARY:Boston Legacy @ Denver Summit
+DTSTAMP:20261215T224405Z
+DTSTART:20270605T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-denver-summit-fc
+	-2027-06-04
+LOCATION:Centennial Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e57a22-d7f8-46ee-8333-6c86147c6b7b@nwslsoccer.com
+SUMMARY:Boston Legacy @ Chicago Stars
+DTSTAMP:20261215T224405Z
+DTSTART:20270731T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-chicago-stars-fc
+	-2027-07-31
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:a1f43fb4-6c2d-49df-bb9f-7358b90c6d00@nwslsoccer.com
+SUMMARY:Boston Legacy vs NC Courage
+DTSTAMP:20261215T224405Z
+DTSTART:20270808T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-boston-leg
+	acy-fc-2027-08-08
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:54fc2bf9-d3a9-4116-b726-943fef579d96@nwslsoccer.com
+SUMMARY:Boston Legacy @ Bay FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270814T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-bay-fc-2027-08-1
+	3
+LOCATION:PayPal Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:3a5aa501-2423-418d-9a3d-46dd8f2ac18e@nwslsoccer.com
+SUMMARY:Boston Legacy vs Angel City
+DTSTAMP:20261215T224405Z
+DTSTART:20270820T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-boston-legacy-fc-20
+	27-08-20
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c4b70b8c-071b-4e16-8b3b-81e04c8ee779@nwslsoccer.com
+SUMMARY:Boston Legacy @ Racing Louisville
+DTSTAMP:20261215T224405Z
+DTSTART:20270824T220000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-racing-louisvill
+	e-fc-2027-08-24
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:b4b7c331-a4a3-4e87-bb5e-9955da98f171@nwslsoccer.com
+SUMMARY:Boston Legacy vs Houston Dash
+DTSTAMP:20261215T224405Z
+DTSTART:20270829T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/houston-dash-at-boston-legacy-fc-202
+	7-08-29
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:19164cb4-9d1a-40ac-9419-ad7786583c29@nwslsoccer.com
+SUMMARY:Boston Legacy @ Utah Royals
+DTSTAMP:20261215T224405Z
+DTSTART:20270906T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-utah-royals-2027
+	-09-05
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:6df84ebe-d9b0-42b7-a1a2-f45d6cddc43b@nwslsoccer.com
+SUMMARY:Boston Legacy vs Bay FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270912T170000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/bay-fc-at-boston-legacy-fc-2027-09-1
+	2
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c69079cb-7da1-47c7-ab06-e27a08f1e1df@nwslsoccer.com
+SUMMARY:Boston Legacy vs Orlando Pride
+DTSTAMP:20261215T224405Z
+DTSTART:20270915T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-boston-legacy-fc
+	-2027-09-15
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:8cc9293e-fb8e-46b0-98b8-4ff750fdea5e@nwslsoccer.com
+SUMMARY:Boston Legacy vs Denver Summit
+DTSTAMP:20261215T224405Z
+DTSTART:20270919T173000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-boston-legacy-fc
+	-2027-09-19
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:b2de298e-1e07-49f3-989a-3133fe37fae3@nwslsoccer.com
+SUMMARY:Boston Legacy @ Portland Thorns
+DTSTAMP:20261215T224405Z
+DTSTART:20270925T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-portland-thorns-
+	fc-2027-09-24
+LOCATION:Providence Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:438ee788-172c-428f-a200-62727e13999f@nwslsoccer.com
+SUMMARY:Boston Legacy @ San Diego Wave
+DTSTAMP:20261215T224405Z
+DTSTART:20271002T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-san-diego-wave-f
+	c-2027-10-01
+LOCATION:Snapdragon Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ca5f3493-86af-42f6-b89d-7fb4f6afc58a@nwslsoccer.com
+SUMMARY:Boston Legacy vs Chicago Stars
+DTSTAMP:20261215T224405Z
+DTSTART:20271017T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-boston-legacy-fc
+	-2027-10-17
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f305cde1-f6d4-47f3-ae26-d1963a2ee703@nwslsoccer.com
+SUMMARY:Boston Legacy @ Washington Spirit
+DTSTAMP:20261215T224405Z
+DTSTART:20271023T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-washington-spiri
+	t-2027-10-23
+LOCATION:Audi Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c64ef4-af81-47b9-ac93-b0dc67354819@nwslsoccer.com
+SUMMARY:Boston Legacy vs Portland Thorns
+DTSTAMP:20261215T224405Z
+DTSTART:20271031T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-boston-legacy-
+	fc-2027-10-31
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+END:VCALENDAR

@@ -26,7 +26,7 @@
 <main class="w-full px-4 py-8">
 	<div class="max-w-7xl mx-auto">
 		<h2 class="text-2xl font-bold mb-6">Women's World Cup 2027</h2>
-		<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
+		<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
 			<CalendarCard
 				title={WWC27_TITLE}
 				appleUrl={wwc27WebcalUrl}
@@ -43,7 +43,7 @@
 		</div>
 
 		<h2 class="text-2xl font-bold mb-6">U.S. National Teams</h2>
-		<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
+		<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
 			{#each nationalTeams as team}
 				{@const httpUrl = `${BASE_PATH}/${team.path}/USA.ics`}
 				{@const webcalUrl = host ? `webcal://${host}${httpUrl}` : httpUrl}
@@ -64,7 +64,7 @@
 		</div>
 
 		<h2 class="text-2xl font-bold mb-6">MLS</h2>
-		<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
+		<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
 			{#each clubsMLS as club}
 				{@const httpUrl = `${BASE_PATH}/mls/${club.abbreviation}.ics`}
 				{@const webcalUrl = host ? `webcal://${host}${httpUrl}` : httpUrl}
@@ -85,7 +85,7 @@
 		</div>
 
 		<h2 class="text-2xl font-bold mb-6">NWSL</h2>
-		<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+		<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
 			{#each clubsNWSL as club}
 				{@const httpUrl = `${BASE_PATH}/nwsl/${club.abbreviation}.ics`}
 				{@const webcalUrl = host ? `webcal://${host}${httpUrl}` : httpUrl}

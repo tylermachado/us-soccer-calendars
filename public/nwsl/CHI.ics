@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Chicago Stars FC
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:83e792ae-6ead-4a10-b53d-9a628844f96a@nwslsoccer.com
+SUMMARY:Chicago Stars @ Bay FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270214T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-bay-fc-2027-02-1
+	3
+LOCATION:PayPal Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e49a74f8-b9da-4f6a-add4-4f222cd67e04@nwslsoccer.com
+SUMMARY:Chicago Stars @ Portland Thorns
+DTSTAMP:20261215T224405Z
+DTSTART:20270222T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-portland-thorns-
+	fc-2027-02-21
+LOCATION:Providence Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e6400615-da12-480b-b90e-07983c0db79d@nwslsoccer.com
+SUMMARY:Chicago Stars @ Denver Summit
+DTSTAMP:20261215T224405Z
+DTSTART:20270314T014500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-denver-summit-fc
+	-2027-03-13
+LOCATION:Centennial Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a4d32c-6277-42c9-8845-7c02eac559b3@nwslsoccer.com
+SUMMARY:Chicago Stars vs Seattle Reign
+DTSTAMP:20261215T224405Z
+DTSTART:20270321T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-chicago-stars-fc
+	-2027-03-21
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:91fa6b55-ae79-42cd-ac09-7a930d7d16d8@nwslsoccer.com
+SUMMARY:Chicago Stars @ San Diego Wave
+DTSTAMP:20261215T224405Z
+DTSTART:20270328T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-san-diego-wave-f
+	c-2027-03-27
+LOCATION:Snapdragon Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:53ec9f04-f4fb-404f-93b8-525f88b481a3@nwslsoccer.com
+SUMMARY:Chicago Stars @ Angel City
+DTSTAMP:20261215T224405Z
+DTSTART:20270404T220000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-angel-city-fc-20
+	27-04-04
+LOCATION:BMO Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d22455b8-0e83-4830-b069-f21c5b952cd1@nwslsoccer.com
+SUMMARY:Chicago Stars vs Portland Thorns
+DTSTAMP:20261215T224405Z
+DTSTART:20270411T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-chicago-stars-
+	fc-2027-04-11
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:bdea28a6-8116-44cb-ba37-02f0f41db05c@nwslsoccer.com
+SUMMARY:Chicago Stars @ Washington Spirit
+DTSTAMP:20261215T224405Z
+DTSTART:20270501T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-washington-spiri
+	t-2027-04-30
+LOCATION:Audi Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:23873b92-81e2-40e5-af11-757a2f62002a@nwslsoccer.com
+SUMMARY:Chicago Stars vs Houston Dash
+DTSTAMP:20261215T224405Z
+DTSTART:20270508T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/houston-dash-at-chicago-stars-fc-202
+	7-05-08
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:5339cdb4-8391-44de-acf3-29618e9aba2f@nwslsoccer.com
+SUMMARY:Chicago Stars @ Orlando Pride
+DTSTAMP:20261215T224405Z
+DTSTART:20270514T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-orlando-pride-sc
+	-2027-05-14
+LOCATION:Inter.co Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:6c3a292b-fd9a-4e79-a8ce-6f525c9fe240@nwslsoccer.com
+SUMMARY:Chicago Stars @ Gotham FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270518T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-gotham-fc-2027-0
+	5-18
+LOCATION:Sports Illustrated Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:20a5e482-df60-4601-960c-713a4cc0ed70@nwslsoccer.com
+SUMMARY:Chicago Stars @ Racing Louisville
+DTSTAMP:20261215T224405Z
+DTSTART:20270522T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-racing-louisvill
+	e-fc-2027-05-22
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:60361f40-9386-4ece-8d1f-be3bba6c8d93@nwslsoccer.com
+SUMMARY:Chicago Stars vs Bay FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270529T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/bay-fc-at-chicago-stars-fc-2027-05-2
+	9
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0565827d-3f82-44ae-ab2e-cc83d9473e4b@nwslsoccer.com
+SUMMARY:Chicago Stars vs Washington Spirit
+DTSTAMP:20261215T224405Z
+DTSTART:20270603T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/washington-spirit-at-chicago-stars-f
+	c-2027-06-02
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:74a62db4-fa06-4766-afe1-2fc60032a52e@nwslsoccer.com
+SUMMARY:Chicago Stars vs Orlando Pride
+DTSTAMP:20261215T224405Z
+DTSTART:20270606T210000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-chicago-stars-fc
+	-2027-06-06
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e57a22-d7f8-46ee-8333-6c86147c6b7b@nwslsoccer.com
+SUMMARY:Chicago Stars vs Boston Legacy
+DTSTAMP:20261215T224405Z
+DTSTART:20270731T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-chicago-stars-fc
+	-2027-07-31
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:4ac034f3-c05a-4fef-ac98-f9c90f69f3b4@nwslsoccer.com
+SUMMARY:Chicago Stars @ Houston Dash
+DTSTAMP:20261215T224405Z
+DTSTART:20270807T003000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-houston-dash-202
+	7-08-06
+LOCATION:Shell Energy Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:420e1710-e88e-44b9-9da9-c162e4794096@nwslsoccer.com
+SUMMARY:Chicago Stars vs Angel City
+DTSTAMP:20261215T224405Z
+DTSTART:20270811T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-chicago-stars-fc-20
+	27-08-10
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:41202a2f-db11-447c-9b9a-94ff57ac5ec0@nwslsoccer.com
+SUMMARY:Chicago Stars vs San Diego Wave
+DTSTAMP:20261215T224405Z
+DTSTART:20270814T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-chicago-stars-f
+	c-2027-08-14
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:55298982-bf17-48e5-bc77-8dc83983beb6@nwslsoccer.com
+SUMMARY:Chicago Stars @ Utah Royals
+DTSTAMP:20261215T224405Z
+DTSTART:20270822T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-utah-royals-2027
+	-08-21
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:47535bce-2bc3-4890-83e6-0265df0f5a17@nwslsoccer.com
+SUMMARY:Chicago Stars vs Racing Louisville
+DTSTAMP:20261215T224405Z
+DTSTART:20270829T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-chicago-star
+	s-fc-2027-08-29
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:7399f635-b226-4ef3-9fc1-c81b02061919@nwslsoccer.com
+SUMMARY:Chicago Stars vs Gotham FC
+DTSTAMP:20261215T224405Z
+DTSTART:20270905T180000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/gotham-fc-at-chicago-stars-fc-2027-0
+	9-05
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:15b5fb65-899f-4465-8923-117839183cb1@nwslsoccer.com
+SUMMARY:Chicago Stars vs NC Courage
+DTSTAMP:20261215T224405Z
+DTSTART:20270911T210000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-chicago-st
+	ars-fc-2027-09-11
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ed5b8d3c-8d30-4584-9708-cfe8a801de48@nwslsoccer.com
+SUMMARY:Chicago Stars @ Seattle Reign
+DTSTAMP:20261215T224405Z
+DTSTART:20270915T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-seattle-reign-fc
+	-2027-09-14
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:914453ae-56bb-4dbd-88d5-3713ff6fb668@nwslsoccer.com
+SUMMARY:Chicago Stars @ KC Current
+DTSTAMP:20261215T224405Z
+DTSTART:20270918T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-kansas-city-curr
+	ent-2027-09-18
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c51c089b-3267-447e-97f6-f2c53ab2613b@nwslsoccer.com
+SUMMARY:Chicago Stars vs Denver Summit
+DTSTAMP:20261215T224405Z
+DTSTART:20270926T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-chicago-stars-fc
+	-2027-09-26
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:793ee2ef-31d3-46f5-b4c4-74b4cf9ebe3e@nwslsoccer.com
+SUMMARY:Chicago Stars @ NC Courage
+DTSTAMP:20261215T224405Z
+DTSTART:20271002T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-north-carolina-c
+	ourage-2027-10-02
+LOCATION:First Horizon Stadium at WakeMed Soccer Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ca5f3493-86af-42f6-b89d-7fb4f6afc58a@nwslsoccer.com
+SUMMARY:Chicago Stars @ Boston Legacy
+DTSTAMP:20261215T224405Z
+DTSTART:20271017T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-boston-legacy-fc
+	-2027-10-17
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d93f2271-e121-41c4-9225-e61c51efefa7@nwslsoccer.com
+SUMMARY:Chicago Stars vs Utah Royals
+DTSTAMP:20261215T224405Z
+DTSTART:20271024T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-chicago-stars-fc-2027
+	-10-24
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c375abd5-1664-4179-a0b1-21f05ae982da@nwslsoccer.com
+SUMMARY:Chicago Stars vs KC Current
+DTSTAMP:20261215T224405Z
+DTSTART:20271031T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-chicago-stars
+	-fc-2027-10-31
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+END:VCALENDAR

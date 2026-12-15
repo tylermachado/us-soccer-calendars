@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Racing Louisville FC
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:97084479-9059-4e49-bef4-4c893984b942@nwslsoccer.com
+SUMMARY:Racing Louisville vs Utah Royals
+DTSTAMP:20261215T224406Z
+DTSTART:20270213T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-racing-louisville-fc-
+	2027-02-13
+LOCATION:TBD
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4edef1-b943-468b-aba9-a511bc022eb7@nwslsoccer.com
+SUMMARY:Racing Louisville @ Houston Dash
+DTSTAMP:20261215T224406Z
+DTSTART:20270222T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-houston-dash
+	-2027-02-21
+LOCATION:Shell Energy Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c6d97ae6-a480-49b3-956f-a69ad6363d82@nwslsoccer.com
+SUMMARY:Racing Louisville @ San Diego Wave
+DTSTAMP:20261215T224406Z
+DTSTART:20270314T014500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-san-diego-wa
+	ve-fc-2027-03-13
+LOCATION:Snapdragon Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:94cb3af9-4a48-40e6-890c-fe6581eb6b86@nwslsoccer.com
+SUMMARY:Racing Louisville vs Washington Spirit
+DTSTAMP:20261215T224406Z
+DTSTART:20270320T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/washington-spirit-at-racing-louisvil
+	le-fc-2027-03-20
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:807ad80d-9ca7-4fb5-942e-f840011ebf52@nwslsoccer.com
+SUMMARY:Racing Louisville @ Portland Thorns
+DTSTAMP:20261215T224406Z
+DTSTART:20270327T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-portland-tho
+	rns-fc-2027-03-26
+LOCATION:Providence Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:86de7869-f78c-4142-9f2b-e176e69fc752@nwslsoccer.com
+SUMMARY:Racing Louisville @ KC Current
+DTSTAMP:20261215T224406Z
+DTSTART:20270403T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-kansas-city-
+	current-2027-04-02
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c685b4df-097e-4817-b417-5c2fc69f9e84@nwslsoccer.com
+SUMMARY:Racing Louisville @ Boston Legacy
+DTSTAMP:20261215T224406Z
+DTSTART:20270406T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-boston-legac
+	y-fc-2027-04-06
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2c066214-39b8-46c4-9a99-929d2706f3fd@nwslsoccer.com
+SUMMARY:Racing Louisville vs Angel City
+DTSTAMP:20261215T224406Z
+DTSTART:20270410T183000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-racing-louisville-f
+	c-2027-04-10
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:a11c6b5f-63f1-469e-beaf-bb80046092d7@nwslsoccer.com
+SUMMARY:Racing Louisville @ NC Courage
+DTSTAMP:20261215T224406Z
+DTSTART:20270501T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-north-caroli
+	na-courage-2027-05-01
+LOCATION:First Horizon Stadium at WakeMed Soccer Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:9ce27dde-bcb9-478b-9350-e0729ef0989d@nwslsoccer.com
+SUMMARY:Racing Louisville @ Denver Summit
+DTSTAMP:20261215T224406Z
+DTSTART:20270509T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-denver-summi
+	t-fc-2027-05-08
+LOCATION:Centennial Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:aad833fe-90bf-4603-b107-c736416d5ab9@nwslsoccer.com
+SUMMARY:Racing Louisville vs Gotham FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270514T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/gotham-fc-at-racing-louisville-fc-20
+	27-05-14
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c3f093ad-ada1-48f5-99c3-e8632411788c@nwslsoccer.com
+SUMMARY:Racing Louisville @ Washington Spirit
+DTSTAMP:20261215T224406Z
+DTSTART:20270520T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-washington-s
+	pirit-2027-05-19
+LOCATION:Audi Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:20a5e482-df60-4601-960c-713a4cc0ed70@nwslsoccer.com
+SUMMARY:Racing Louisville vs Chicago Stars
+DTSTAMP:20261215T224406Z
+DTSTART:20270522T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-racing-louisvill
+	e-fc-2027-05-22
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c0ddd642-198e-4ecf-b71a-6f91bd88a3ad@nwslsoccer.com
+SUMMARY:Racing Louisville vs Orlando Pride
+DTSTAMP:20261215T224406Z
+DTSTART:20270530T210000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-racing-louisvill
+	e-fc-2027-05-30
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:8fb01533-a2cf-4821-a7f6-b5e31cc5f0de@nwslsoccer.com
+SUMMARY:Racing Louisville vs NC Courage
+DTSTAMP:20261215T224406Z
+DTSTART:20270605T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-racing-lou
+	isville-fc-2027-06-05
+LOCATION:TBD
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce90290-f24d-48d2-8922-cd3ff6d30a10@nwslsoccer.com
+SUMMARY:Racing Louisville @ Seattle Reign
+DTSTAMP:20261215T224406Z
+DTSTART:20270801T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-seattle-reig
+	n-fc-2027-08-01
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:7506bafb-64d5-437d-af37-60c41cf54c32@nwslsoccer.com
+SUMMARY:Racing Louisville vs Bay FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270807T203000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/bay-fc-at-racing-louisville-fc-2027-
+	08-07
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0435c6d9-20b6-4cdf-a2b1-4bdca92b99a5@nwslsoccer.com
+SUMMARY:Racing Louisville @ Orlando Pride
+DTSTAMP:20261215T224406Z
+DTSTART:20270815T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-orlando-prid
+	e-sc-2027-08-15
+LOCATION:Inter.co Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0c5a148e-26c2-492b-a807-ddd5e9af530d@nwslsoccer.com
+SUMMARY:Racing Louisville vs KC Current
+DTSTAMP:20261215T224406Z
+DTSTART:20270821T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-racing-louisv
+	ille-fc-2027-08-21
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c4b70b8c-071b-4e16-8b3b-81e04c8ee779@nwslsoccer.com
+SUMMARY:Racing Louisville vs Boston Legacy
+DTSTAMP:20261215T224406Z
+DTSTART:20270824T220000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-racing-louisvill
+	e-fc-2027-08-24
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:47535bce-2bc3-4890-83e6-0265df0f5a17@nwslsoccer.com
+SUMMARY:Racing Louisville @ Chicago Stars
+DTSTAMP:20261215T224406Z
+DTSTART:20270829T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-chicago-star
+	s-fc-2027-08-29
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0783e022-ccc6-4894-89d4-561762862cb1@nwslsoccer.com
+SUMMARY:Racing Louisville vs Seattle Reign
+DTSTAMP:20261215T224406Z
+DTSTART:20270903T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-racing-louisvill
+	e-fc-2027-09-03
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:58155bfd-b918-4111-8050-00812b81f117@nwslsoccer.com
+SUMMARY:Racing Louisville vs Denver Summit
+DTSTAMP:20261215T224406Z
+DTSTART:20270908T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-racing-louisvill
+	e-fc-2027-09-08
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0df5ff47-f7fc-4f0a-babb-83f4b21cd3a0@nwslsoccer.com
+SUMMARY:Racing Louisville @ Utah Royals
+DTSTAMP:20261215T224406Z
+DTSTART:20270912T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-utah-royals-
+	2027-09-11
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e8e2944d-b7c6-4096-9848-f851c3aba40a@nwslsoccer.com
+SUMMARY:Racing Louisville @ Bay FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270918T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-bay-fc-2027-
+	09-17
+LOCATION:PayPal Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:3dec0dc8-c7fa-47b1-9e8d-ac16a422ea35@nwslsoccer.com
+SUMMARY:Racing Louisville vs San Diego Wave
+DTSTAMP:20261215T224406Z
+DTSTART:20270925T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-racing-louisvil
+	le-fc-2027-09-25
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:48450d10-40aa-43e4-bb62-b8deb8f5c99c@nwslsoccer.com
+SUMMARY:Racing Louisville @ Gotham FC
+DTSTAMP:20261215T224406Z
+DTSTART:20271003T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-gotham-fc-20
+	27-10-03
+LOCATION:Sports Illustrated Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f2aca246-f9b5-4e4d-8c78-0855de1bc32f@nwslsoccer.com
+SUMMARY:Racing Louisville vs Portland Thorns
+DTSTAMP:20261215T224406Z
+DTSTART:20271015T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-racing-louisvi
+	lle-fc-2027-10-15
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:68dae175-2f02-4153-a96e-c8e70a20ef4f@nwslsoccer.com
+SUMMARY:Racing Louisville vs Houston Dash
+DTSTAMP:20261215T224406Z
+DTSTART:20271022T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/houston-dash-at-racing-louisville-fc
+	-2027-10-22
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:91e7d290-4feb-494d-9d12-33dc0eabd857@nwslsoccer.com
+SUMMARY:Racing Louisville @ Angel City
+DTSTAMP:20261215T224406Z
+DTSTART:20271031T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-angel-city-f
+	c-2027-10-31
+LOCATION:BMO Stadium
+DURATION:PT2H
+END:VEVENT
+END:VCALENDAR

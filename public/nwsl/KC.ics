@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Kansas City Current
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:feebc75f-3892-40f7-b75a-f7dae9bdeb3f@nwslsoccer.com
+SUMMARY:KC Current @ Portland Thorns
+DTSTAMP:20261215T224406Z
+DTSTART:20270214T014500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-portland-thor
+	ns-fc-2027-02-13
+LOCATION:Providence Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c2f7150c-044a-4eb8-a1d1-5d5b67a6716d@nwslsoccer.com
+SUMMARY:KC Current @ San Diego Wave
+DTSTAMP:20261215T224406Z
+DTSTART:20270220T030000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-san-diego-wav
+	e-fc-2027-02-19
+LOCATION:Snapdragon Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:50e59668-8dde-4362-a475-9f293c3bd583@nwslsoccer.com
+SUMMARY:KC Current vs Orlando Pride
+DTSTAMP:20261215T224406Z
+DTSTART:20270313T173000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ABC\, ESPN+
+URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-kansas-city-curr
+	ent-2027-03-13
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:cb0fe687-7dce-437c-bb6a-7b6edfa2e76a@nwslsoccer.com
+SUMMARY:KC Current vs Denver Summit
+DTSTAMP:20261215T224406Z
+DTSTART:20270320T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-kansas-city-curr
+	ent-2027-03-19
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b8c4c9-851b-4c07-b28f-efbf1bfb3c4b@nwslsoccer.com
+SUMMARY:KC Current @ Boston Legacy
+DTSTAMP:20261215T224406Z
+DTSTART:20270327T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-boston-legacy
+	-fc-2027-03-27
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:86de7869-f78c-4142-9f2b-e176e69fc752@nwslsoccer.com
+SUMMARY:KC Current vs Racing Louisville
+DTSTAMP:20261215T224406Z
+DTSTART:20270403T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-kansas-city-
+	current-2027-04-02
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:14bdec7e-fb26-4332-885d-9a2c93202c7e@nwslsoccer.com
+SUMMARY:KC Current @ Bay FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270407T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-bay-fc-2027-0
+	4-06
+LOCATION:PayPal Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0c0239-d63d-4e66-ad7a-c41c4e27f5ad@nwslsoccer.com
+SUMMARY:KC Current @ Houston Dash
+DTSTAMP:20261215T224406Z
+DTSTART:20270410T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-houston-dash-
+	2027-04-09
+LOCATION:Shell Energy Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:80fb9b6b-d442-49fc-9431-6dbdb727a723@nwslsoccer.com
+SUMMARY:KC Current vs Portland Thorns
+DTSTAMP:20261215T224406Z
+DTSTART:20270501T170000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
+URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-kansas-city-cu
+	rrent-2027-05-01
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0836e191-94a9-4a42-ab97-0110a6893643@nwslsoccer.com
+SUMMARY:KC Current vs Boston Legacy
+DTSTAMP:20261215T224406Z
+DTSTART:20270505T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-kansas-city-curr
+	ent-2027-05-04
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bb3c12-2016-4486-ba74-24bb0e973493@nwslsoccer.com
+SUMMARY:KC Current vs San Diego Wave
+DTSTAMP:20261215T224406Z
+DTSTART:20270509T163000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-kansas-city-cur
+	rent-2027-05-09
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:fc662a7a-066d-46cc-85c7-a97e43c85283@nwslsoccer.com
+SUMMARY:KC Current @ Washington Spirit
+DTSTAMP:20261215T224406Z
+DTSTART:20270515T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-washington-sp
+	irit-2027-05-14
+LOCATION:Audi Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2775fcb4-81db-418b-ac34-e68a4889f40f@nwslsoccer.com
+SUMMARY:KC Current @ Utah Royals
+DTSTAMP:20261215T224406Z
+DTSTART:20270519T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-utah-royals-2
+	027-05-18
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:587fa65d-27b9-4344-84db-ce955b6469f2@nwslsoccer.com
+SUMMARY:KC Current @ Angel City
+DTSTAMP:20261215T224406Z
+DTSTART:20270523T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-angel-city-fc
+	-2027-05-22
+LOCATION:BMO Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:934d0c8c-30d1-4723-aa80-caf10ac49ed2@nwslsoccer.com
+SUMMARY:KC Current vs Houston Dash
+DTSTAMP:20261215T224406Z
+DTSTART:20270529T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/houston-dash-at-kansas-city-current-
+	2027-05-28
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ac0674-c198-42b5-9a35-233f1e18d85b@nwslsoccer.com
+SUMMARY:KC Current vs NC Courage
+DTSTAMP:20261215T224406Z
+DTSTART:20270601T233000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-kansas-cit
+	y-current-2027-06-01
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:226505a3-d687-4236-bb7a-23a92506f656@nwslsoccer.com
+SUMMARY:KC Current vs Bay FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270605T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/bay-fc-at-kansas-city-current-2027-0
+	6-05
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:173e8fa5-0cf5-46bf-8c53-cd4a3347f61d@nwslsoccer.com
+SUMMARY:KC Current @ NC Courage
+DTSTAMP:20261215T224406Z
+DTSTART:20270731T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-north-carolin
+	a-courage-2027-07-31
+LOCATION:First Horizon Stadium at WakeMed Soccer Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d839aebd-111d-4a99-a136-ed371cc25aec@nwslsoccer.com
+SUMMARY:KC Current vs Washington Spirit
+DTSTAMP:20261215T224406Z
+DTSTART:20270807T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/washington-spirit-at-kansas-city-cur
+	rent-2027-08-07
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:457d94ac-7284-4c56-925f-7be6f6b55e84@nwslsoccer.com
+SUMMARY:KC Current @ Denver Summit
+DTSTAMP:20261215T224406Z
+DTSTART:20270814T180000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-denver-summit
+	-fc-2027-08-14
+LOCATION:Centennial Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0c5a148e-26c2-492b-a807-ddd5e9af530d@nwslsoccer.com
+SUMMARY:KC Current @ Racing Louisville
+DTSTAMP:20261215T224406Z
+DTSTART:20270821T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-racing-louisv
+	ille-fc-2027-08-21
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:29b6eff6-bcd9-4b75-a4f5-7a416b10e251@nwslsoccer.com
+SUMMARY:KC Current @ Gotham FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270829T180000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-gotham-fc-202
+	7-08-29
+LOCATION:Sports Illustrated Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:b2e01758-eadc-4106-acc4-268e1144e929@nwslsoccer.com
+SUMMARY:KC Current vs Angel City
+DTSTAMP:20261215T224406Z
+DTSTART:20270904T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-kansas-city-current
+	-2027-09-04
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:26f44e46-f4b8-4a79-b16f-ce3a4eec9ea2@nwslsoccer.com
+SUMMARY:KC Current vs Seattle Reign
+DTSTAMP:20261215T224406Z
+DTSTART:20270911T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-kansas-city-curr
+	ent-2027-09-11
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:914453ae-56bb-4dbd-88d5-3713ff6fb668@nwslsoccer.com
+SUMMARY:KC Current vs Chicago Stars
+DTSTAMP:20261215T224406Z
+DTSTART:20270918T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-kansas-city-curr
+	ent-2027-09-18
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:87257708-0c83-4bfb-a009-e5b8157f451d@nwslsoccer.com
+SUMMARY:KC Current @ Orlando Pride
+DTSTAMP:20261215T224406Z
+DTSTART:20270924T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-orlando-pride
+	-sc-2027-09-24
+LOCATION:Inter.co Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:48bdc58d-7ea2-4b61-afd9-9a25c6d595c6@nwslsoccer.com
+SUMMARY:KC Current vs Utah Royals
+DTSTAMP:20261215T224406Z
+DTSTART:20271002T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-kansas-city-current-2
+	027-10-01
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa93d5c-eb23-4a90-8d6b-47f9bc67bed6@nwslsoccer.com
+SUMMARY:KC Current @ Seattle Reign
+DTSTAMP:20261215T224406Z
+DTSTART:20271016T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-seattle-reign
+	-fc-2027-10-15
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:1541dd58-6dd6-4484-9259-75fb9a2eab5c@nwslsoccer.com
+SUMMARY:KC Current vs Gotham FC
+DTSTAMP:20261215T224406Z
+DTSTART:20271023T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/gotham-fc-at-kansas-city-current-202
+	7-10-23
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:c375abd5-1664-4179-a0b1-21f05ae982da@nwslsoccer.com
+SUMMARY:KC Current @ Chicago Stars
+DTSTAMP:20261215T224406Z
+DTSTART:20271031T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-chicago-stars
+	-fc-2027-10-31
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,334 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Utah Royals
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:97084479-9059-4e49-bef4-4c893984b942@nwslsoccer.com
+SUMMARY:Utah Royals @ Racing Louisville
+DTSTAMP:20261215T224407Z
+DTSTART:20270213T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-racing-louisville-fc-
+	2027-02-13
+LOCATION:TBD
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ba300c82-4f5a-4922-81af-94964c375dd7@nwslsoccer.com
+SUMMARY:Utah Royals @ Angel City
+DTSTAMP:20261215T224407Z
+DTSTART:20270221T040000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-angel-city-fc-2027-02
+	-20
+LOCATION:BMO Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:84721567-1057-43ff-a1c1-2e4afd1dd755@nwslsoccer.com
+SUMMARY:Utah Royals @ Boston Legacy
+DTSTAMP:20261215T224407Z
+DTSTART:20270313T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-boston-legacy-fc-2027
+	-03-13
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5aafd2-9774-46c2-9a18-ef278410c19d@nwslsoccer.com
+SUMMARY:Utah Royals vs Portland Thorns
+DTSTAMP:20261215T224407Z
+DTSTART:20270320T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-utah-royals-20
+	27-03-19
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:810670b7-4ff6-4462-b303-b71dd028374c@nwslsoccer.com
+SUMMARY:Utah Royals vs Seattle Reign
+DTSTAMP:20261215T224407Z
+DTSTART:20270327T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-utah-royals-2027
+	-03-26
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfb9bd5-8b32-436d-b189-cc6d8699f484@nwslsoccer.com
+SUMMARY:Utah Royals @ Washington Spirit
+DTSTAMP:20261215T224407Z
+DTSTART:20270331T220000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-washington-spirit-202
+	7-03-31
+LOCATION:Audi Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2d5ab6d7-64cb-4aff-a758-ef51f4a13691@nwslsoccer.com
+SUMMARY:Utah Royals vs Houston Dash
+DTSTAMP:20261215T224407Z
+DTSTART:20270404T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/houston-dash-at-utah-royals-2027-04-
+	03
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:5bf2bd4c-e830-496f-b7d5-b44aebbe86ab@nwslsoccer.com
+SUMMARY:Utah Royals @ Gotham FC
+DTSTAMP:20261215T224407Z
+DTSTART:20270410T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-gotham-fc-2027-04-10
+LOCATION:Sports Illustrated Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:da496672-d1d7-4799-8eb9-5ba4f2f6cdb9@nwslsoccer.com
+SUMMARY:Utah Royals vs Orlando Pride
+DTSTAMP:20261215T224407Z
+DTSTART:20270502T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-utah-royals-2027
+	-05-01
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:1ededfe8-092d-40a0-a1f4-d9d68826b148@nwslsoccer.com
+SUMMARY:Utah Royals vs Washington Spirit
+DTSTAMP:20261215T224407Z
+DTSTART:20270505T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/washington-spirit-at-utah-royals-202
+	7-05-04
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:732d40c0-8449-4d46-942c-e4b417ee71e6@nwslsoccer.com
+SUMMARY:Utah Royals @ Bay FC
+DTSTAMP:20261215T224407Z
+DTSTART:20270510T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-bay-fc-2027-05-09
+LOCATION:PayPal Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:8d16d5e7-339c-4c65-ab95-9313607c4244@nwslsoccer.com
+SUMMARY:Utah Royals vs Angel City
+DTSTAMP:20261215T224407Z
+DTSTART:20270515T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-utah-royals-2027-05
+	-14
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2775fcb4-81db-418b-ac34-e68a4889f40f@nwslsoccer.com
+SUMMARY:Utah Royals vs KC Current
+DTSTAMP:20261215T224407Z
+DTSTART:20270519T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-utah-royals-2
+	027-05-18
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:6f160fae-3e65-4c2c-9de0-27c45446e231@nwslsoccer.com
+SUMMARY:Utah Royals @ NC Courage
+DTSTAMP:20261215T224407Z
+DTSTART:20270522T170000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-north-carolina-courag
+	e-2027-05-22
+LOCATION:First Horizon Stadium at WakeMed Soccer Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:97922159-ce84-4196-a7e5-06bcb5dadcb0@nwslsoccer.com
+SUMMARY:Utah Royals vs Gotham FC
+DTSTAMP:20261215T224407Z
+DTSTART:20270529T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/gotham-fc-at-utah-royals-2027-05-28
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ae980aa5-e176-4d47-aab3-1d24b2c098bf@nwslsoccer.com
+SUMMARY:Utah Royals @ San Diego Wave
+DTSTAMP:20261215T224407Z
+DTSTART:20270606T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-san-diego-wave-fc-202
+	7-06-06
+LOCATION:Snapdragon Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e86175-00b9-4863-acfe-690044d83033@nwslsoccer.com
+SUMMARY:Utah Royals vs San Diego Wave
+DTSTAMP:20261215T224407Z
+DTSTART:20270801T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-utah-royals-202
+	7-07-31
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:36fb6a45-6643-4955-8cab-dc071c59c679@nwslsoccer.com
+SUMMARY:Utah Royals @ Seattle Reign
+DTSTAMP:20261215T224407Z
+DTSTART:20270807T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-seattle-reign-fc-2027
+	-08-06
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:f0dfbf4a-5d7f-4d1a-a6d7-98041b5bbae3@nwslsoccer.com
+SUMMARY:Utah Royals @ Portland Thorns
+DTSTAMP:20261215T224407Z
+DTSTART:20270815T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-portland-thorns-fc-20
+	27-08-14
+LOCATION:Providence Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:55298982-bf17-48e5-bc77-8dc83983beb6@nwslsoccer.com
+SUMMARY:Utah Royals vs Chicago Stars
+DTSTAMP:20261215T224407Z
+DTSTART:20270822T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-utah-royals-2027
+	-08-21
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:85ca0ab9-4179-4ae3-961d-b46cf03a4218@nwslsoccer.com
+SUMMARY:Utah Royals vs Denver Summit
+DTSTAMP:20261215T224407Z
+DTSTART:20270829T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-utah-royals-2027
+	-08-28
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:7aec1d5d-0efe-48fd-9d1c-e5057983bc53@nwslsoccer.com
+SUMMARY:Utah Royals @ Orlando Pride
+DTSTAMP:20261215T224407Z
+DTSTART:20270901T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-orlando-pride-sc-2027
+	-09-01
+LOCATION:Inter.co Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:19164cb4-9d1a-40ac-9419-ad7786583c29@nwslsoccer.com
+SUMMARY:Utah Royals vs Boston Legacy
+DTSTAMP:20261215T224407Z
+DTSTART:20270906T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-utah-royals-2027
+	-09-05
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0df5ff47-f7fc-4f0a-babb-83f4b21cd3a0@nwslsoccer.com
+SUMMARY:Utah Royals vs Racing Louisville
+DTSTAMP:20261215T224407Z
+DTSTART:20270912T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-utah-royals-
+	2027-09-11
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:9929d33c-fe6f-41fd-9932-8df8a4b20e76@nwslsoccer.com
+SUMMARY:Utah Royals @ Houston Dash
+DTSTAMP:20261215T224407Z
+DTSTART:20270918T003000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-houston-dash-2027-09-
+	17
+LOCATION:Shell Energy Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4a9778-4233-416c-bf01-10cd47f2f9e2@nwslsoccer.com
+SUMMARY:Utah Royals vs NC Courage
+DTSTAMP:20261215T224407Z
+DTSTART:20270926T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-utah-royal
+	s-2027-09-25
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:48bdc58d-7ea2-4b61-afd9-9a25c6d595c6@nwslsoccer.com
+SUMMARY:Utah Royals @ KC Current
+DTSTAMP:20261215T224407Z
+DTSTART:20271002T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-kansas-city-current-2
+	027-10-01
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:77ce59fa-0124-4fd4-bb11-ab53c3906fbe@nwslsoccer.com
+SUMMARY:Utah Royals vs Bay FC
+DTSTAMP:20261215T224407Z
+DTSTART:20271017T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/bay-fc-at-utah-royals-2027-10-16
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d93f2271-e121-41c4-9225-e61c51efefa7@nwslsoccer.com
+SUMMARY:Utah Royals @ Chicago Stars
+DTSTAMP:20261215T224407Z
+DTSTART:20271024T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-chicago-stars-fc-2027
+	-10-24
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0cce9a44-b15f-4d4e-b8a7-7012c67f9531@nwslsoccer.com
+SUMMARY:Utah Royals @ Denver Summit
+DTSTAMP:20261215T224407Z
+DTSTART:20271031T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-denver-summit-fc-2027
+	-10-31
+LOCATION:Centennial Stadium
+DURATION:PT2H
+END:VEVENT
+END:VCALENDAR

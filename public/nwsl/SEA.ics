@@ -1,0 +1,338 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle Reign FC
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:565b6ff7-82be-4675-8ab3-103ac8cb52ef@nwslsoccer.com
+SUMMARY:Seattle Reign @ Orlando Pride
+DTSTAMP:20261215T224406Z
+DTSTART:20270213T233000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-orlando-pride-sc
+	-2027-02-13
+LOCATION:Inter.co Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c14d4b-8228-4073-aa8f-41b840b43f26@nwslsoccer.com
+SUMMARY:Seattle Reign vs Washington Spirit
+DTSTAMP:20261215T224406Z
+DTSTART:20270221T014500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/washington-spirit-at-seattle-reign-f
+	c-2027-02-20
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:09906e25-bf3b-47d3-9e31-0edec6cd6702@nwslsoccer.com
+SUMMARY:Seattle Reign vs Angel City
+DTSTAMP:20261215T224406Z
+DTSTART:20270315T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-seattle-reign-fc-20
+	27-03-14
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a4d32c-6277-42c9-8845-7c02eac559b3@nwslsoccer.com
+SUMMARY:Seattle Reign @ Chicago Stars
+DTSTAMP:20261215T224406Z
+DTSTART:20270321T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-chicago-stars-fc
+	-2027-03-21
+LOCATION:Martin Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:810670b7-4ff6-4462-b303-b71dd028374c@nwslsoccer.com
+SUMMARY:Seattle Reign @ Utah Royals
+DTSTAMP:20261215T224406Z
+DTSTART:20270327T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-utah-royals-2027
+	-03-26
+LOCATION:America First Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:e07dea37-c955-45c8-8053-9820a55f225d@nwslsoccer.com
+SUMMARY:Seattle Reign @ Houston Dash
+DTSTAMP:20261215T224406Z
+DTSTART:20270401T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-houston-dash-202
+	7-03-31
+LOCATION:Shell Energy Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:73631b0e-4c9e-4dac-bb3f-f66adcc4c25a@nwslsoccer.com
+SUMMARY:Seattle Reign vs Denver Summit
+DTSTAMP:20261215T224406Z
+DTSTART:20270405T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-seattle-reign-fc
+	-2027-04-04
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:26edffa1-4828-48c8-b2e1-2e35c69bc9f5@nwslsoccer.com
+SUMMARY:Seattle Reign @ Boston Legacy
+DTSTAMP:20261215T224406Z
+DTSTART:20270411T160000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-boston-legacy-fc
+	-2027-04-11
+LOCATION:Centreville Bank Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:50bef62f-b11a-4c52-8cb9-8918f1a4554b@nwslsoccer.com
+SUMMARY:Seattle Reign @ Gotham FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270502T163000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-gotham-fc-2027-0
+	5-02
+LOCATION:Sports Illustrated Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:9d04fcf3-2078-4b92-8f65-7420cf361ea5@nwslsoccer.com
+SUMMARY:Seattle Reign vs NC Courage
+DTSTAMP:20261215T224406Z
+DTSTART:20270508T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-seattle-re
+	ign-fc-2027-05-07
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:486318a0-cb23-499c-abf7-0b034ac0daee@nwslsoccer.com
+SUMMARY:Seattle Reign @ Denver Summit
+DTSTAMP:20261215T224406Z
+DTSTART:20270516T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-denver-summit-fc
+	-2027-05-16
+LOCATION:Centennial Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ae98bfb7-fd3f-497e-8a48-6a7f4e1ca82b@nwslsoccer.com
+SUMMARY:Seattle Reign vs Bay FC
+DTSTAMP:20261215T224406Z
+DTSTART:20270523T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/bay-fc-at-seattle-reign-fc-2027-05-2
+	3
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:1399eae3-7d33-4e4a-8363-5ffa0d940161@nwslsoccer.com
+SUMMARY:Seattle Reign @ San Diego Wave
+DTSTAMP:20261215T224406Z
+DTSTART:20270527T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-san-diego-wave-f
+	c-2027-05-26
+LOCATION:Snapdragon Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:a2ae714c-0220-4162-aa24-01f6544dcffd@nwslsoccer.com
+SUMMARY:Seattle Reign vs Boston Legacy
+DTSTAMP:20261215T224406Z
+DTSTART:20270530T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-seattle-reign-fc
+	-2027-05-30
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:eaf1b7de-56d3-43fa-bca9-7dfa6c1c6875@nwslsoccer.com
+SUMMARY:Seattle Reign @ Angel City
+DTSTAMP:20261215T224406Z
+DTSTART:20270606T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-angel-city-fc-20
+	27-06-05
+LOCATION:BMO Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce90290-f24d-48d2-8922-cd3ff6d30a10@nwslsoccer.com
+SUMMARY:Seattle Reign vs Racing Louisville
+DTSTAMP:20261215T224406Z
+DTSTART:20270801T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
+URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-seattle-reig
+	n-fc-2027-08-01
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:36fb6a45-6643-4955-8cab-dc071c59c679@nwslsoccer.com
+SUMMARY:Seattle Reign vs Utah Royals
+DTSTAMP:20261215T224406Z
+DTSTART:20270807T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/utah-royals-at-seattle-reign-fc-2027
+	-08-06
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d90347c6-b34d-4f13-a157-9758aae49d69@nwslsoccer.com
+SUMMARY:Seattle Reign vs Houston Dash
+DTSTAMP:20261215T224406Z
+DTSTART:20270816T010000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/houston-dash-at-seattle-reign-fc-202
+	7-08-15
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:1dcf1c80-d0ed-44f7-af7e-07d4619e7aca@nwslsoccer.com
+SUMMARY:Seattle Reign @ Portland Thorns
+DTSTAMP:20261215T224406Z
+DTSTART:20270821T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-portland-thorns-
+	fc-2027-08-20
+LOCATION:Providence Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:9da44c8d-7d93-4cee-a7ea-d24555225bf5@nwslsoccer.com
+SUMMARY:Seattle Reign vs San Diego Wave
+DTSTAMP:20261215T224406Z
+DTSTART:20270825T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
+URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-seattle-reign-f
+	c-2027-08-24
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2cc49f-0a03-4f61-881c-cb6f85e07209@nwslsoccer.com
+SUMMARY:Seattle Reign @ Bay FC
+DTSTAMP:20261215T224407Z
+DTSTART:20270828T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-bay-fc-2027-08-2
+	7
+LOCATION:PayPal Park
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:0783e022-ccc6-4894-89d4-561762862cb1@nwslsoccer.com
+SUMMARY:Seattle Reign @ Racing Louisville
+DTSTAMP:20261215T224407Z
+DTSTART:20270903T230000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-racing-louisvill
+	e-fc-2027-09-03
+LOCATION:Lynn Family Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:26f44e46-f4b8-4a79-b16f-ce3a4eec9ea2@nwslsoccer.com
+SUMMARY:Seattle Reign @ KC Current
+DTSTAMP:20261215T224407Z
+DTSTART:20270911T223000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-kansas-city-curr
+	ent-2027-09-11
+LOCATION:CPKC Stadium
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:ed5b8d3c-8d30-4584-9708-cfe8a801de48@nwslsoccer.com
+SUMMARY:Seattle Reign vs Chicago Stars
+DTSTAMP:20261215T224407Z
+DTSTART:20270915T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
+URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-seattle-reign-fc
+	-2027-09-14
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:2da0d02f-5ef6-411a-8636-179dfee25b57@nwslsoccer.com
+SUMMARY:Seattle Reign vs Gotham FC
+DTSTAMP:20261215T224407Z
+DTSTART:20270919T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/gotham-fc-at-seattle-reign-fc-2027-0
+	9-18
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:5731c2da-3d9e-4e68-a3d5-f2f03923e537@nwslsoccer.com
+SUMMARY:Seattle Reign @ Washington Spirit
+DTSTAMP:20261215T224407Z
+DTSTART:20270925T000000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-washington-spiri
+	t-2027-09-24
+LOCATION:Audi Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:d4f1ab24-c64c-47b4-82c8-90ac12be67e9@nwslsoccer.com
+SUMMARY:Seattle Reign vs Portland Thorns
+DTSTAMP:20261215T224407Z
+DTSTART:20271002T200000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-seattle-reign-
+	fc-2027-10-02
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa93d5c-eb23-4a90-8d6b-47f9bc67bed6@nwslsoccer.com
+SUMMARY:Seattle Reign vs KC Current
+DTSTAMP:20261215T224407Z
+DTSTART:20271016T020000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
+URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-seattle-reign
+	-fc-2027-10-15
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:581fc8d2-872a-4baf-b052-4cee4a15aea5@nwslsoccer.com
+SUMMARY:Seattle Reign vs Orlando Pride
+DTSTAMP:20261215T224407Z
+DTSTART:20271024T004500Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ION
+URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-seattle-reign-fc
+	-2027-10-23
+LOCATION:Lumen Field
+DURATION:PT2H
+END:VEVENT
+BEGIN:VEVENT
+UID:6b89f502-8760-46d0-8ad4-d2b56ad2d324@nwslsoccer.com
+SUMMARY:Seattle Reign @ NC Courage
+DTSTAMP:20261215T224407Z
+DTSTART:20271031T190000Z
+DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
+URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-north-carolina-c
+	ourage-2027-10-31
+LOCATION:First Horizon Stadium at WakeMed Soccer Park
+DURATION:PT2H
+END:VEVENT
+END:VCALENDAR

@@ -39,15 +39,15 @@
 	}
 </script>
 
-<div class="p-4 rounded-lg" style="background-color: {backgroundColor};">
-	<div class="text-lg font-semibold mb-3" style="color: {textColor};">{title}</div>
-	<div class="flex flex-row gap-2">
+<div class="h-full flex flex-col p-3 sm:p-4 rounded-lg" style="background-color: {backgroundColor};">
+	<div class="text-base sm:text-lg font-semibold mb-3" style="color: {textColor};">{title}</div>
+	<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-auto">
 		<a
 			href={appleUrl}
 			target="_blank"
 			rel="noreferrer"
 			title={appleTitle}
-			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline flex-1"
+			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline"
 			style="background-color: {backgroundColor}; color: {textColor}; border: 1px solid {borderColor};"
 		>
 			Apple
@@ -57,7 +57,7 @@
 			target="_blank"
 			rel="noreferrer"
 			title={googleTitle}
-			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline flex-1"
+			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline"
 			style="background-color: {backgroundColor}; color: {textColor}; border: 1px solid {borderColor};"
 		>
 			Google
@@ -67,7 +67,7 @@
 			target="_blank"
 			rel="noreferrer"
 			title={outlookTitle}
-			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline flex-1"
+			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline"
 			style="background-color: {backgroundColor}; color: {textColor}; border: 1px solid {borderColor};"
 		>
 			Outlook
@@ -76,7 +76,7 @@
 			href={downloadUrl}
 			download={downloadFilename}
 			title={downloadTitle}
-			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline flex-1"
+			class="inline-flex items-center justify-center h-7 px-2 rounded text-sm font-semibold capitalize cursor-pointer hover:underline"
 			style="background-color: {backgroundColor}; color: {textColor}; border: 1px solid {borderColor};"
 		>
 			Download
