@@ -93,7 +93,8 @@ async function generateWWC27() {
       const matchData = {};
       matchData.uid = match.IdMatch + '@fifa.com';
       matchData.calName = CAL_NAME;
-      matchData.title = home + ' vs ' + away;
+      // Prefix knockout matches (no group) with the round, e.g. "(Quarter-final) W53 vs W54"
+      matchData.title = (describe(match.GroupName) ? '' : '(' + describe(match.StageName) + ') ') + home + ' vs ' + away;
       matchData.location = [describe(match.Stadium?.Name), city && titleCaseCity(city), country && (COUNTRY_NAMES[country] ?? country)].filter(Boolean).join(', ');
       matchData.description = '🏆 ' + stage + ' (Match ' + match.MatchNumber + ')';
       matchData.url = FIXTURES_URL;
