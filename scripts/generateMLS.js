@@ -57,7 +57,7 @@ async function fetchAllMatches(baseUrl) {
 }
 
 async function generateMLS() {
-  const baseUrl = 'https://stats-api.mlssoccer.com/matches/seasons/MLS-SEA-0001KA?match_date[gte]=2027-01-01&match_date[lte]=2027-12-31&per_page=600&sort=planned_kickoff_time:asc,home_team_name:asc';
+  const baseUrl = 'https://stats-api.mlssoccer.com/matches/seasons/MLS-SEA-0002KB?match_date[gte]=2027-01-01&match_date[lte]=2027-12-31&per_page=600&sort=planned_kickoff_time:asc,home_team_name:asc';
   const matches = await fetchAllMatches(baseUrl);
 
   clubsData.forEach((club) => {
