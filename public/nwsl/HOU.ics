@@ -7,8 +7,8 @@ X-WR-CALNAME:Houston Dash
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:811c1c1d-1a17-43d9-b2d5-fefcd90697af@nwslsoccer.com
-SUMMARY:Houston Dash vs Boston Legacy
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Legacy
+DTSTAMP:20261216T030611Z
 DTSTART:20270213T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-houston-dash-202
@@ -18,8 +18,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:2d4edef1-b943-468b-aba9-a511bc022eb7@nwslsoccer.com
-SUMMARY:Houston Dash vs Racing Louisville
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Racing
+DTSTAMP:20261216T030611Z
 DTSTART:20270222T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-houston-dash
@@ -29,8 +29,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:d44eae00-733a-4472-b117-301bdea35aa6@nwslsoccer.com
-SUMMARY:Houston Dash vs NC Courage
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Courage
+DTSTAMP:20261216T030611Z
 DTSTART:20270313T233000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-houston-da
@@ -40,8 +40,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:204f7f71-b1f5-4b7a-a855-ff738c3bb45b@nwslsoccer.com
-SUMMARY:Houston Dash @ Orlando Pride
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Pride
+DTSTAMP:20261216T030611Z
 DTSTART:20270319T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-orlando-pride-sc-202
@@ -51,8 +51,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:b83dc431-775c-428b-b4cd-4fe55f6a8f32@nwslsoccer.com
-SUMMARY:Houston Dash vs Gotham FC
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Gotham
+DTSTAMP:20261216T030611Z
 DTSTART:20270327T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-houston-dash-2027-03-26
@@ -61,8 +61,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:e07dea37-c955-45c8-8053-9820a55f225d@nwslsoccer.com
-SUMMARY:Houston Dash vs Seattle Reign
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Reign
+DTSTAMP:20261216T030611Z
 DTSTART:20270401T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-houston-dash-202
@@ -72,8 +72,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:2d5ab6d7-64cb-4aff-a758-ef51f4a13691@nwslsoccer.com
-SUMMARY:Houston Dash @ Utah Royals
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Royals
+DTSTAMP:20261216T030611Z
 DTSTART:20270404T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-utah-royals-2027-04-
@@ -83,8 +83,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:1d0c0239-d63d-4e66-ad7a-c41c4e27f5ad@nwslsoccer.com
-SUMMARY:Houston Dash vs KC Current
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Current
+DTSTAMP:20261216T030611Z
 DTSTART:20270410T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-houston-dash-
@@ -94,8 +94,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:08062eec-197a-45b0-a1b0-58981e79954e@nwslsoccer.com
-SUMMARY:Houston Dash vs Bay FC
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Bay FC
+DTSTAMP:20261216T030611Z
 DTSTART:20270501T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-houston-dash-2027-04-30
@@ -104,8 +104,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:370c19c5-038f-4a87-82a2-05682139e9fe@nwslsoccer.com
-SUMMARY:Houston Dash @ Gotham FC
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Gotham
+DTSTAMP:20261216T030611Z
 DTSTART:20270505T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-gotham-fc-2027-05-05
@@ -114,8 +114,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:23873b92-81e2-40e5-af11-757a2f62002a@nwslsoccer.com
-SUMMARY:Houston Dash @ Chicago Stars
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Stars
+DTSTAMP:20261216T030611Z
 DTSTART:20270508T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-chicago-stars-fc-202
@@ -125,8 +125,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:78e6cd9b-eb25-4624-bd1b-64c93c02478e@nwslsoccer.com
-SUMMARY:Houston Dash @ NC Courage
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Courage
+DTSTAMP:20261216T030611Z
 DTSTART:20270515T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-north-carolina-coura
@@ -136,8 +136,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:07e197a3-8c9d-4a48-8f70-d73740e206df@nwslsoccer.com
-SUMMARY:Houston Dash vs San Diego Wave
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Wave
+DTSTAMP:20261216T030611Z
 DTSTART:20270522T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-houston-dash-20
@@ -147,8 +147,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:934d0c8c-30d1-4723-aa80-caf10ac49ed2@nwslsoccer.com
-SUMMARY:Houston Dash @ KC Current
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Current
+DTSTAMP:20261216T030611Z
 DTSTART:20270529T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-kansas-city-current-
@@ -158,8 +158,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:ab742196-3042-43f3-bafc-7323348e8eb3@nwslsoccer.com
-SUMMARY:Houston Dash @ Washington Spirit
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Spirit
+DTSTAMP:20261216T030611Z
 DTSTART:20270606T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-washington-spirit-20
@@ -169,8 +169,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:eb13317c-3477-4689-95af-612302012336@nwslsoccer.com
-SUMMARY:Houston Dash vs Angel City
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Angel City
+DTSTAMP:20261216T030611Z
 DTSTART:20270731T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-houston-dash-2027-0
@@ -180,8 +180,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:4ac034f3-c05a-4fef-ac98-f9c90f69f3b4@nwslsoccer.com
-SUMMARY:Houston Dash vs Chicago Stars
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Stars
+DTSTAMP:20261216T030611Z
 DTSTART:20270807T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-houston-dash-202
@@ -191,8 +191,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:d90347c6-b34d-4f13-a157-9758aae49d69@nwslsoccer.com
-SUMMARY:Houston Dash @ Seattle Reign
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Reign
+DTSTAMP:20261216T030611Z
 DTSTART:20270816T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-seattle-reign-fc-202
@@ -202,8 +202,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:f7346f7d-6649-4d2f-970d-55b2ee9666cb@nwslsoccer.com
-SUMMARY:Houston Dash @ San Diego Wave
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Wave
+DTSTAMP:20261216T030611Z
 DTSTART:20270821T023000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-san-diego-wave-fc-20
@@ -213,8 +213,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:967405f5-ed15-4543-a87f-f2e29491ada6@nwslsoccer.com
-SUMMARY:Houston Dash vs Portland Thorns
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Thorns
+DTSTAMP:20261216T030611Z
 DTSTART:20270826T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-houston-dash-2
@@ -224,8 +224,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:b4b7c331-a4a3-4e87-bb5e-9955da98f171@nwslsoccer.com
-SUMMARY:Houston Dash @ Boston Legacy
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Legacy
+DTSTAMP:20261216T030611Z
 DTSTART:20270829T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-boston-legacy-fc-202
@@ -235,8 +235,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:f6fec159-bed7-4b71-9ec3-7ddf77e74ae0@nwslsoccer.com
-SUMMARY:Houston Dash @ Denver Summit
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Summit
+DTSTAMP:20261216T030611Z
 DTSTART:20270905T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-denver-summit-fc-202
@@ -246,8 +246,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:8b286b20-6a63-4317-8988-3bd5d34a3985@nwslsoccer.com
-SUMMARY:Houston Dash vs Orlando Pride
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Pride
+DTSTAMP:20261216T030611Z
 DTSTART:20270911T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-houston-dash-202
@@ -257,8 +257,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:fcfd08ed-e502-4ed7-b98c-660bc43a281e@nwslsoccer.com
-SUMMARY:Houston Dash @ Portland Thorns
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Thorns
+DTSTAMP:20261216T030611Z
 DTSTART:20270915T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-portland-thorns-fc-2
@@ -268,8 +268,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:9929d33c-fe6f-41fd-9932-8df8a4b20e76@nwslsoccer.com
-SUMMARY:Houston Dash vs Utah Royals
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Royals
+DTSTAMP:20261216T030611Z
 DTSTART:20270918T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-houston-dash-2027-09-
@@ -279,8 +279,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:379e3d32-8c41-40ea-84b1-99713a00bbcd@nwslsoccer.com
-SUMMARY:Houston Dash @ Bay FC
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Bay FC
+DTSTAMP:20261216T030611Z
 DTSTART:20270925T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-bay-fc-2027-09-24
@@ -289,8 +289,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:1e05f4d5-5033-4c17-b541-d8c030a2a94d@nwslsoccer.com
-SUMMARY:Houston Dash @ Angel City
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Angel City
+DTSTAMP:20261216T030611Z
 DTSTART:20271003T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-angel-city-fc-2027-1
@@ -300,8 +300,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:96eccb90-5906-4e53-b15c-d34813bb53e4@nwslsoccer.com
-SUMMARY:Houston Dash vs Denver Summit
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Summit
+DTSTAMP:20261216T030611Z
 DTSTART:20271016T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-houston-dash-202
@@ -311,8 +311,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:68dae175-2f02-4153-a96e-c8e70a20ef4f@nwslsoccer.com
-SUMMARY:Houston Dash @ Racing Louisville
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash @ Racing
+DTSTAMP:20261216T030611Z
 DTSTART:20271022T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-racing-louisville-fc
@@ -322,8 +322,8 @@ DURATION:PT2H
 END:VEVENT
 BEGIN:VEVENT
 UID:6f8054bd-67b3-431d-93b8-117b631b1a73@nwslsoccer.com
-SUMMARY:Houston Dash vs Washington Spirit
-DTSTAMP:20261215T224406Z
+SUMMARY:Dash vs Spirit
+DTSTAMP:20261216T030611Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-houston-dash-20
