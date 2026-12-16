@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:feebc75f-3892-40f7-b75a-f7dae9bdeb3f@nwslsoccer.com
 SUMMARY:Thorns vs Current
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270214T014500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-portland-thor
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e49a74f8-b9da-4f6a-add4-4f222cd67e04@nwslsoccer.com
 SUMMARY:Thorns vs Stars
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270222T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-portland-thorns-
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:69e656ea-9a76-4e46-8e14-8aaa34396713@nwslsoccer.com
 SUMMARY:Thorns @ Bay FC
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270313T030000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-bay-fc-2027-03
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bc5aafd2-9774-46c2-9a18-ef278410c19d@nwslsoccer.com
 SUMMARY:Thorns @ Royals
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270320T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-utah-royals-20
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:807ad80d-9ca7-4fb5-942e-f840011ebf52@nwslsoccer.com
 SUMMARY:Thorns vs Racing
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270327T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-portland-tho
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed553fb0-b8ed-4782-91d3-4423b78d36e7@nwslsoccer.com
 SUMMARY:Thorns vs Spirit
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270404T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-portland-thorns
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d22455b8-0e83-4830-b069-f21c5b952cd1@nwslsoccer.com
 SUMMARY:Thorns @ Stars
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270411T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-chicago-stars-
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:80fb9b6b-d442-49fc-9431-6dbdb727a723@nwslsoccer.com
 SUMMARY:Thorns @ Current
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270501T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-kansas-city-cu
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ef57e718-e50a-48b9-b794-1dfe73156770@nwslsoccer.com
 SUMMARY:Thorns vs Angel City
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270509T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-portland-thorns-fc-
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:863ade54-ce68-4fe0-b52b-3b336531922d@nwslsoccer.com
 SUMMARY:Thorns vs Bay FC
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270516T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-portland-thorns-fc-2027-05
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:67f3c452-a845-4e83-a8af-71465f25bf88@nwslsoccer.com
 SUMMARY:Thorns @ Pride
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270521T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-orlando-pride-
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3fe301f7-81a2-4cab-b602-097925085768@nwslsoccer.com
 SUMMARY:Thorns vs Courage
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270529T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-portland-t
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:57c9dbd9-9d19-498f-96cd-c5c61c612751@nwslsoccer.com
 SUMMARY:Thorns @ Summit
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270602T013000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-denver-summit-
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d877baba-7ab6-4efb-89d8-ce60ee2e4c2c@nwslsoccer.com
 SUMMARY:Thorns @ Gotham
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270605T160000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-gotham-fc-2027
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:67cc1c9f-60ce-434c-9dca-ecd1ba14fcd9@nwslsoccer.com
 SUMMARY:Thorns vs Pride
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270731T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-portland-thorns-
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:266e8f65-ba21-4a0e-9e72-8431d52d2474@nwslsoccer.com
 SUMMARY:Thorns @ Angel City
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270807T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-angel-city-fc-
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d76f8b6f-b629-4996-b8c9-5ec506f0268a@nwslsoccer.com
 SUMMARY:Thorns vs Wave
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270812T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-portland-thorns
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f0dfbf4a-5d7f-4d1a-a6d7-98041b5bbae3@nwslsoccer.com
 SUMMARY:Thorns vs Royals
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270815T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-portland-thorns-fc-20
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1dcf1c80-d0ed-44f7-af7e-07d4619e7aca@nwslsoccer.com
 SUMMARY:Thorns vs Reign
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270821T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-portland-thorns-
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:967405f5-ed15-4543-a87f-f2e29491ada6@nwslsoccer.com
 SUMMARY:Thorns @ Dash
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270826T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-houston-dash-2
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:24f11eea-8bf4-40b3-87ac-3f55cd4e178a@nwslsoccer.com
 SUMMARY:Thorns @ Courage
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270828T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-north-carolina
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8e5a6a1c-c83f-4023-8943-3b5ce8d9c80f@nwslsoccer.com
 SUMMARY:Thorns @ Spirit
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270905T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-washington-spi
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0a6a9efd-c76b-47ed-80d1-fa61f8b0950a@nwslsoccer.com
 SUMMARY:Thorns vs Gotham
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270912T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-portland-thorns-fc-2027
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fcfd08ed-e502-4ed7-b98c-660bc43a281e@nwslsoccer.com
 SUMMARY:Thorns vs Dash
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270915T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-portland-thorns-fc-2
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c9c36b66-7474-402d-a423-2b56e2a9cd3f@nwslsoccer.com
 SUMMARY:Thorns @ Wave
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270920T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-san-diego-wave
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b2de298e-1e07-49f3-989a-3133fe37fae3@nwslsoccer.com
 SUMMARY:Thorns vs Legacy
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20270925T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-portland-thorns-
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d4f1ab24-c64c-47b4-82c8-90ac12be67e9@nwslsoccer.com
 SUMMARY:Thorns @ Reign
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20271002T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-seattle-reign-
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f2aca246-f9b5-4e4d-8c78-0855de1bc32f@nwslsoccer.com
 SUMMARY:Thorns @ Racing
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20271015T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-racing-louisvi
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3ef4496f-abab-488d-81dc-1efb4bfae499@nwslsoccer.com
 SUMMARY:Thorns vs Summit
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20271024T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-portland-thorns-
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e6c64ef4-af81-47b9-ac93-b0dc67354819@nwslsoccer.com
 SUMMARY:Thorns @ Legacy
-DTSTAMP:20261216T030617Z
+DTSTAMP:20261216T154105Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-boston-legacy-

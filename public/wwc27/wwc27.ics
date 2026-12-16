@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:400022890@fifa.com
 SUMMARY:Brazil vs New Zealand
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270624T190000Z
 DESCRIPTION:🏆 First Stage - Group A (Match 1)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022883@fifa.com
 SUMMARY:Colombia vs Denmark
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270625T160000Z
 DESCRIPTION:🏆 First Stage - Group B (Match 3)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022887@fifa.com
 SUMMARY:England vs Morocco
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270625T190000Z
 DESCRIPTION:🏆 First Stage - Group B (Match 4)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022891@fifa.com
 SUMMARY:DPR Korea vs A4 - PO 1 (AUT/SLV)
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270625T230000Z
 DESCRIPTION:🏆 First Stage - Group A (Match 2)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022871@fifa.com
 SUMMARY:Italy vs D4 - PO 2 (VEN/RSA)
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270626T153000Z
 DESCRIPTION:🏆 First Stage - Group D (Match 7)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022876@fifa.com
 SUMMARY:Spain vs Australia
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270626T180000Z
 DESCRIPTION:🏆 First Stage - Group C (Match 5)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022879@fifa.com
 SUMMARY:Malawi vs Argentina
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270626T210000Z
 DESCRIPTION:🏆 First Stage - Group C (Match 6)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022874@fifa.com
 SUMMARY:Canada vs China PR
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270627T000000Z
 DESCRIPTION:🏆 First Stage - Group D (Match 8)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022903@fifa.com
 SUMMARY:Germany vs E2 - PO 3 (HAI/GHA)
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270627T153000Z
 DESCRIPTION:🏆 First Stage - Group E (Match 9)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022897@fifa.com
 SUMMARY:France vs Iceland
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270627T183000Z
 DESCRIPTION:🏆 First Stage - Group F (Match 11)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022899@fifa.com
 SUMMARY:Cameroon vs Jamaica
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270627T210000Z
 DESCRIPTION:🏆 First Stage - Group F (Match 12)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022901@fifa.com
 SUMMARY:Korea Republic vs Norway
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270628T000000Z
 DESCRIPTION:🏆 First Stage - Group E (Match 10)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022907@fifa.com
 SUMMARY:Netherlands vs Algeria
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270628T180000Z
 DESCRIPTION:🏆 First Stage - Group G (Match 13)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022906@fifa.com
 SUMMARY:Japan vs Mexico
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270628T210000Z
 DESCRIPTION:🏆 First Stage - Group G (Match 14)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022914@fifa.com
 SUMMARY:USA vs Philippines
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270629T000000Z
 DESCRIPTION:🏆 First Stage - Group H (Match 15)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022889@fifa.com
 SUMMARY:A4 - PO 1 (AUT/SLV) vs New Zealand
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270629T160000Z
 DESCRIPTION:🏆 First Stage - Group A (Match 17)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022916@fifa.com
 SUMMARY:Republic of Ireland vs Sweden
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270629T190000Z
 DESCRIPTION:🏆 First Stage - Group H (Match 16)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022893@fifa.com
 SUMMARY:Brazil vs DPR Korea
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270629T230000Z
 DESCRIPTION:🏆 First Stage - Group A (Match 18)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022884@fifa.com
 SUMMARY:Denmark vs Morocco
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270630T180000Z
 DESCRIPTION:🏆 First Stage - Group B (Match 20)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022882@fifa.com
 SUMMARY:England vs Colombia
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270630T210000Z
 DESCRIPTION:🏆 First Stage - Group B (Match 19)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022881@fifa.com
 SUMMARY:Argentina vs Australia
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270701T000000Z
 DESCRIPTION:🏆 First Stage - Group C (Match 21)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022878@fifa.com
 SUMMARY:Spain vs Malawi
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270701T170000Z
 DESCRIPTION:🏆 First Stage - Group C (Match 22)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022875@fifa.com
 SUMMARY:Canada vs Italy
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270701T200000Z
 DESCRIPTION:🏆 First Stage - Group D (Match 24)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022873@fifa.com
 SUMMARY:D4 - PO 2 (VEN/RSA) vs China PR
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270701T230000Z
 DESCRIPTION:🏆 First Stage - Group D (Match 23)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022894@fifa.com
 SUMMARY:Jamaica vs Iceland
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270702T160000Z
 DESCRIPTION:🏆 First Stage - Group F (Match 27)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022902@fifa.com
 SUMMARY:Germany vs Korea Republic
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270702T190000Z
 DESCRIPTION:🏆 First Stage - Group E (Match 25)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022905@fifa.com
 SUMMARY:Norway vs E2 - PO 3 (HAI/GHA)
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270702T220000Z
 DESCRIPTION:🏆 First Stage - Group E (Match 26)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022909@fifa.com
 SUMMARY:Algeria vs Mexico
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270703T160000Z
 DESCRIPTION:🏆 First Stage - Group G (Match 29)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022895@fifa.com
 SUMMARY:France vs Cameroon
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270703T190000Z
 DESCRIPTION:🏆 First Stage - Group F (Match 28)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022910@fifa.com
 SUMMARY:Japan vs Netherlands
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270703T230000Z
 DESCRIPTION:🏆 First Stage - Group G (Match 30)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -338,7 +338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022913@fifa.com
 SUMMARY:Sweden vs Philippines
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270704T160000Z
 DESCRIPTION:🏆 First Stage - Group H (Match 31)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -349,7 +349,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022917@fifa.com
 SUMMARY:USA vs Republic of Ireland
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270704T190000Z
 DESCRIPTION:🏆 First Stage - Group H (Match 32)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -360,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022892@fifa.com
 SUMMARY:New Zealand vs DPR Korea
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270704T220000Z
 DESCRIPTION:🏆 First Stage - Group A (Match 33)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -371,7 +371,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022888@fifa.com
 SUMMARY:A4 - PO 1 (AUT/SLV) vs Brazil
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270704T220000Z
 DESCRIPTION:🏆 First Stage - Group A (Match 34)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -382,7 +382,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022885@fifa.com
 SUMMARY:Morocco vs Colombia
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270705T190000Z
 DESCRIPTION:🏆 First Stage - Group B (Match 35)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -393,7 +393,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022886@fifa.com
 SUMMARY:Denmark vs England
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270705T190000Z
 DESCRIPTION:🏆 First Stage - Group B (Match 36)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -404,7 +404,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022877@fifa.com
 SUMMARY:Argentina vs Spain
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270705T220000Z
 DESCRIPTION:🏆 First Stage - Group C (Match 37)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -415,7 +415,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022880@fifa.com
 SUMMARY:Australia vs Malawi
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270705T220000Z
 DESCRIPTION:🏆 First Stage - Group C (Match 38)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -426,7 +426,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022872@fifa.com
 SUMMARY:D4 - PO 2 (VEN/RSA) vs Canada
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270706T230000Z
 DESCRIPTION:🏆 First Stage - Group D (Match 39)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -437,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022870@fifa.com
 SUMMARY:China PR vs Italy
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270706T230000Z
 DESCRIPTION:🏆 First Stage - Group D (Match 40)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -448,7 +448,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022904@fifa.com
 SUMMARY:E2 - PO 3 (HAI/GHA) vs Korea Republic
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270707T170000Z
 DESCRIPTION:🏆 First Stage - Group E (Match 41)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -459,7 +459,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022900@fifa.com
 SUMMARY:Norway vs Germany
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270707T170000Z
 DESCRIPTION:🏆 First Stage - Group E (Match 42)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -470,7 +470,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022898@fifa.com
 SUMMARY:Iceland vs Cameroon
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270707T200000Z
 DESCRIPTION:🏆 First Stage - Group F (Match 43)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -481,7 +481,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022896@fifa.com
 SUMMARY:Jamaica vs France
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270707T200000Z
 DESCRIPTION:🏆 First Stage - Group F (Match 44)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -492,7 +492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022908@fifa.com
 SUMMARY:Mexico vs Netherlands
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270708T190000Z
 DESCRIPTION:🏆 First Stage - Group G (Match 45)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -503,7 +503,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022911@fifa.com
 SUMMARY:Algeria vs Japan
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270708T190000Z
 DESCRIPTION:🏆 First Stage - Group G (Match 46)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -514,7 +514,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022912@fifa.com
 SUMMARY:Sweden vs USA
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270709T000000Z
 DESCRIPTION:🏆 First Stage - Group H (Match 47)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -525,7 +525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022915@fifa.com
 SUMMARY:Philippines vs Republic of Ireland
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270709T000000Z
 DESCRIPTION:🏆 First Stage - Group H (Match 48)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -536,7 +536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022931@fifa.com
 SUMMARY:(Round of 16) 1C vs 2D
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270710T190000Z
 DESCRIPTION:🏆 Round of 16 (Match 50)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -547,7 +547,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022928@fifa.com
 SUMMARY:(Round of 16) 1A vs 2B
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270710T230000Z
 DESCRIPTION:🏆 Round of 16 (Match 49)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -558,7 +558,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022926@fifa.com
 SUMMARY:(Round of 16) 1B vs 2A
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270711T160000Z
 DESCRIPTION:🏆 Round of 16 (Match 51)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -569,7 +569,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022933@fifa.com
 SUMMARY:(Round of 16) 1D vs 2C
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270711T200000Z
 DESCRIPTION:🏆 Round of 16 (Match 52)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -580,7 +580,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022930@fifa.com
 SUMMARY:(Round of 16) 1E vs 2F
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270712T190000Z
 DESCRIPTION:🏆 Round of 16 (Match 53)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -591,7 +591,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022932@fifa.com
 SUMMARY:(Round of 16) 1G vs 2H
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270712T230000Z
 DESCRIPTION:🏆 Round of 16 (Match 54)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -602,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022929@fifa.com
 SUMMARY:(Round of 16) 1F vs 2E
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270713T170000Z
 DESCRIPTION:🏆 Round of 16 (Match 55)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -613,7 +613,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022927@fifa.com
 SUMMARY:(Round of 16) 1H vs 2G
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270713T210000Z
 DESCRIPTION:🏆 Round of 16 (Match 56)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -624,7 +624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022924@fifa.com
 SUMMARY:(Quarter-final) W53 vs W54
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270716T190000Z
 DESCRIPTION:🏆 Quarter-final (Match 58)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -635,7 +635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022922@fifa.com
 SUMMARY:(Quarter-final) W49 vs W50
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270716T230000Z
 DESCRIPTION:🏆 Quarter-final (Match 57)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -646,7 +646,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022925@fifa.com
 SUMMARY:(Quarter-final) W55 vs W56
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270717T160000Z
 DESCRIPTION:🏆 Quarter-final (Match 60)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -657,7 +657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022923@fifa.com
 SUMMARY:(Quarter-final) W51 vs W52
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270717T200000Z
 DESCRIPTION:🏆 Quarter-final (Match 59)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -668,7 +668,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022921@fifa.com
 SUMMARY:(Semi-final) W57 vs W58
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270720T190000Z
 DESCRIPTION:🏆 Semi-final (Match 61)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -679,7 +679,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022920@fifa.com
 SUMMARY:(Semi-final) W59 vs W60
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270721T190000Z
 DESCRIPTION:🏆 Semi-final (Match 62)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -690,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022919@fifa.com
 SUMMARY:(Bronze final) RU61 vs RU62
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270724T190000Z
 DESCRIPTION:🏆 Bronze final (Match 63)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
@@ -701,7 +701,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:400022918@fifa.com
 SUMMARY:(Final) W61 vs W62
-DTSTAMP:20261215T231223Z
+DTSTAMP:20261216T154051Z
 DTSTART:20270725T190000Z
 DESCRIPTION:🏆 Final (Match 64)
 URL:https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/s
