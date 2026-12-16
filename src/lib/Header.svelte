@@ -1,5 +1,5 @@
 <header class="w-full bg-gradient-to-r from-slate-900 to-slate-800 text-white mb-12">
-	<div class="max-w-3xl mx-auto px-4 py-12 sm:py-16">
+	<div class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
 		<div class="flex items-start gap-4">
 			<div class="text-5xl">⚽️</div>
 			<div class="flex-1">

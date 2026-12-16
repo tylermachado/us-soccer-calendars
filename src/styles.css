@@ -17,7 +17,7 @@
 
 @layer components {
   main {
-    @apply max-w-3xl mx-auto px-4;
+    @apply max-w-5xl mx-auto px-4;
   }
 }
 

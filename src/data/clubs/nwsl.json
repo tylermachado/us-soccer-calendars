@@ -76,16 +76,16 @@
     "abbreviation": "NC",
     "shortname": "Courage",
     "slug": "north-carolina-courage-nwsl",
-    "primaryColor": "#B3A369",
-    "secondaryColor": "#01426A"
+    "primaryColor": "#01426A",
+    "secondaryColor": "#B3A369"
   },
   {
     "club": "Orlando Pride SC",
     "abbreviation": "ORL",
     "shortname": "Pride",
     "slug": "orlando-pride-sc-nwsl",
-    "primaryColor": "#00B5E2",
-    "secondaryColor": "#5F249F"
+    "primaryColor": "#5F249F",
+    "secondaryColor": "#00B5E2"
   },
   {
     "club": "Portland Thorns FC",
@@ -108,8 +108,8 @@
     "abbreviation": "SEA",
     "shortname": "Reign",
     "slug": "seattle-reign-fc-nwsl",
-    "primaryColor": "#D6A461",
-    "secondaryColor": "#2E407A"
+    "primaryColor": "#2E407A",
+    "secondaryColor": "#D6A461"
   },
   {
     "club": "Utah Royals",
@@ -124,7 +124,7 @@
     "abbreviation": "WAS",
     "shortname": "Spirit",
     "slug": "washington-spirit-nwsl",
-    "primaryColor": "#EDE939",
-    "secondaryColor": "#003A40"
+    "primaryColor": "#003A40",
+    "secondaryColor": "#EDE939"
   }
 ]
