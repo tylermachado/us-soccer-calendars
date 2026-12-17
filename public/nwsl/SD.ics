@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:d1dccafe-7d91-4210-a35a-f396cfa34885@nwslsoccer.com
 SUMMARY:Wave vs Gotham
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270213T030000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-san-diego-wave-fc-2027-
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c2f7150c-044a-4eb8-a1d1-5d5b67a6716d@nwslsoccer.com
 SUMMARY:Wave vs Current
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270220T030000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-san-diego-wav
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c6d97ae6-a480-49b3-956f-a69ad6363d82@nwslsoccer.com
 SUMMARY:Wave vs Racing
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270314T014500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-san-diego-wa
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3ab645d0-701d-4ab8-9464-0387012d1214@nwslsoccer.com
 SUMMARY:Wave @ Gotham
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270321T163000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-gotham-fc-2027-
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:91fa6b55-ae79-42cd-ac09-7a930d7d16d8@nwslsoccer.com
 SUMMARY:Wave vs Stars
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270328T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-san-diego-wave-f
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:4aac640c-d365-43b1-a3b4-aa74b3e9bd6c@nwslsoccer.com
 SUMMARY:Wave @ Bay FC
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270403T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-bay-fc-2027-04-
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c0759189-da0c-4ff3-a63f-b54069022a63@nwslsoccer.com
 SUMMARY:Wave @ Courage
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270410T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-north-carolina-
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:648bd46b-d33a-4bb6-8b56-dba93b19b6ae@nwslsoccer.com
 SUMMARY:Wave vs Summit
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270501T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-san-diego-wave-f
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:98c21a4c-edc9-44be-a4ca-61f7b3e3b339@nwslsoccer.com
 SUMMARY:Wave vs Bay FC
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270506T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-san-diego-wave-fc-2027-05-
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a9bb3c12-2016-4486-ba74-24bb0e973493@nwslsoccer.com
 SUMMARY:Wave @ Current
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270509T163000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-kansas-city-cur
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9529ea71-0594-438e-9b9f-9ff002fd7a29@nwslsoccer.com
 SUMMARY:Wave @ Legacy
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270516T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-boston-legacy-f
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:07e197a3-8c9d-4a48-8f70-d73740e206df@nwslsoccer.com
 SUMMARY:Wave @ Dash
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270522T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-houston-dash-20
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1399eae3-7d33-4e4a-8363-5ffa0d940161@nwslsoccer.com
 SUMMARY:Wave vs Reign
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270527T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-san-diego-wave-f
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5942109f-9a07-401e-85a3-36a482d595b2@nwslsoccer.com
 SUMMARY:Wave @ Summit
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270530T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-denver-summit-f
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ae980aa5-e176-4d47-aab3-1d24b2c098bf@nwslsoccer.com
 SUMMARY:Wave vs Royals
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270606T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-san-diego-wave-fc-202
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f9e86175-00b9-4863-acfe-690044d83033@nwslsoccer.com
 SUMMARY:Wave @ Royals
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270801T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-utah-royals-202
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f1f9d864-19d5-4b84-bdb3-561d2df4ef82@nwslsoccer.com
 SUMMARY:Wave vs Pride
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270807T023000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-san-diego-wave-f
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d76f8b6f-b629-4996-b8c9-5ec506f0268a@nwslsoccer.com
 SUMMARY:Wave @ Thorns
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270812T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-portland-thorns
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:41202a2f-db11-447c-9b9a-94ff57ac5ec0@nwslsoccer.com
 SUMMARY:Wave @ Stars
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270814T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-chicago-stars-f
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f7346f7d-6649-4d2f-970d-55b2ee9666cb@nwslsoccer.com
 SUMMARY:Wave vs Dash
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270821T023000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-san-diego-wave-fc-20
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9da44c8d-7d93-4cee-a7ea-d24555225bf5@nwslsoccer.com
 SUMMARY:Wave @ Reign
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270825T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-seattle-reign-f
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:98b212ea-65b7-46e2-b520-a51b545a6584@nwslsoccer.com
 SUMMARY:Wave @ Angel City
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270830T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-angel-city-fc-2
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:45a192bc-ee45-4ce5-bcfb-9a004e9a589b@nwslsoccer.com
 SUMMARY:Wave vs Courage
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270904T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-san-diego-
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dd23d8fe-779e-4f4a-8542-d8fef6d67bcd@nwslsoccer.com
 SUMMARY:Wave vs Spirit
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270913T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-san-diego-wave-
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c9c36b66-7474-402d-a423-2b56e2a9cd3f@nwslsoccer.com
 SUMMARY:Wave vs Thorns
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270920T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-san-diego-wave
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3dec0dc8-c7fa-47b1-9e8d-ac16a422ea35@nwslsoccer.com
 SUMMARY:Wave @ Racing
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20270925T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-racing-louisvil
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:438ee788-172c-428f-a200-62727e13999f@nwslsoccer.com
 SUMMARY:Wave vs Legacy
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20271002T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-san-diego-wave-f
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1d68b9eb-3ae6-48d3-b8f0-85dd90694f94@nwslsoccer.com
 SUMMARY:Wave @ Spirit
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20271016T163000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-washington-spir
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e21e70d1-e789-4090-87e3-e2648b30a4b9@nwslsoccer.com
 SUMMARY:Wave vs Angel City
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20271023T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-san-diego-wave-fc-2
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2f2059b1-d51a-41ec-affa-0986f4cc94d2@nwslsoccer.com
 SUMMARY:Wave @ Pride
-DTSTAMP:20261216T154106Z
+DTSTAMP:20261217T111759Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-orlando-pride-s

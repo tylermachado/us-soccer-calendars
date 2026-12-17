@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:679a9b82-aae6-48e0-9351-2ac7a7c737f2@nwslsoccer.com
 SUMMARY:Courage vs Summit
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270213T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-north-carolina-c
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d47fbead-991d-470a-8432-fa9368b147e1@nwslsoccer.com
 SUMMARY:Courage @ Gotham
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270220T233000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-gotham-fc-
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d44eae00-733a-4472-b117-301bdea35aa6@nwslsoccer.com
 SUMMARY:Courage @ Dash
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270313T233000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-houston-da
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6318d0f8-8ab2-4b35-b186-e6af9ea01159@nwslsoccer.com
 SUMMARY:Courage vs Legacy
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270320T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-north-carolina-c
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fbff61a2-dec5-4a94-af5a-437743f35b61@nwslsoccer.com
 SUMMARY:Courage @ Summit
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270327T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-denver-sum
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9732511e-1994-4bb3-987c-98bb3eabd688@nwslsoccer.com
 SUMMARY:Courage vs Gotham
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270331T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-north-carolina-courage-
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:81726027-ce5a-4b71-82fb-7db6f51baf2b@nwslsoccer.com
 SUMMARY:Courage @ Pride
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270403T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-orlando-pr
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c0759189-da0c-4ff3-a63f-b54069022a63@nwslsoccer.com
 SUMMARY:Courage vs Wave
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270410T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-north-carolina-
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a11c6b5f-63f1-469e-beaf-bb80046092d7@nwslsoccer.com
 SUMMARY:Courage vs Racing
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270501T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-north-caroli
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9d04fcf3-2078-4b92-8f65-7420cf361ea5@nwslsoccer.com
 SUMMARY:Courage @ Reign
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270508T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-seattle-re
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:78e6cd9b-eb25-4624-bd1b-64c93c02478e@nwslsoccer.com
 SUMMARY:Courage vs Dash
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270515T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-north-carolina-coura
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6f160fae-3e65-4c2c-9de0-27c45446e231@nwslsoccer.com
 SUMMARY:Courage vs Royals
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270522T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-north-carolina-courag
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3fe301f7-81a2-4cab-b602-097925085768@nwslsoccer.com
 SUMMARY:Courage @ Thorns
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270529T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-portland-t
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c4ac0674-c198-42b5-9a35-233f1e18d85b@nwslsoccer.com
 SUMMARY:Courage @ Current
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270601T233000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-kansas-cit
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8fb01533-a2cf-4821-a7f6-b5e31cc5f0de@nwslsoccer.com
 SUMMARY:Courage @ Racing
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270605T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-racing-lou
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:173e8fa5-0cf5-46bf-8c53-cd4a3347f61d@nwslsoccer.com
 SUMMARY:Courage vs Current
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270731T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-north-carolin
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a1f43fb4-6c2d-49df-bb9f-7358b90c6d00@nwslsoccer.com
 SUMMARY:Courage @ Legacy
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270808T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-boston-leg
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eec29209-3349-4c0f-8575-65ec801a2977@nwslsoccer.com
 SUMMARY:Courage @ Spirit
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270814T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-washington
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:54ec2ccf-235d-4da6-98ec-8122f3dc2d2c@nwslsoccer.com
 SUMMARY:Courage vs Pride
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270818T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-north-carolina-c
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9d2ca3e9-b3b6-4849-94a6-2ff0232ad0d5@nwslsoccer.com
 SUMMARY:Courage vs Bay FC
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270822T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-north-carolina-courage-202
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:24f11eea-8bf4-40b3-87ac-3f55cd4e178a@nwslsoccer.com
 SUMMARY:Courage vs Thorns
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270828T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-north-carolina
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:45a192bc-ee45-4ce5-bcfb-9a004e9a589b@nwslsoccer.com
 SUMMARY:Courage @ Wave
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270904T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-san-diego-
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ad2a5eaa-7485-4ffb-b59d-1ae000a4a264@nwslsoccer.com
 SUMMARY:Courage @ Angel City
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270908T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-angel-city
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:15b5fb65-899f-4465-8923-117839183cb1@nwslsoccer.com
 SUMMARY:Courage @ Stars
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270911T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-chicago-st
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9642d7a1-fc54-4b8e-93d7-83fab9eb2666@nwslsoccer.com
 SUMMARY:Courage vs Spirit
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270919T193000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-north-carolina-
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0f4a9778-4233-416c-bf01-10cd47f2f9e2@nwslsoccer.com
 SUMMARY:Courage @ Royals
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20270926T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-utah-royal
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:793ee2ef-31d3-46f5-b4c4-74b4cf9ebe3e@nwslsoccer.com
 SUMMARY:Courage vs Stars
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20271002T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-north-carolina-c
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1c1f0e59-468d-449f-a80d-44475abfb51c@nwslsoccer.com
 SUMMARY:Courage vs Angel City
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20271016T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-north-carolina-cour
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2dd62292-cca8-46e1-b9a6-ffdc90f389c7@nwslsoccer.com
 SUMMARY:Courage @ Bay FC
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20271023T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-bay-fc-202
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6b89f502-8760-46d0-8ad4-d2b56ad2d324@nwslsoccer.com
 SUMMARY:Courage vs Reign
-DTSTAMP:20261216T154103Z
+DTSTAMP:20261217T111756Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-north-carolina-c

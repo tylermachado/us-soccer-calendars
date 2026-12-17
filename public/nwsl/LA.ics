@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ae4b77f3-1177-49a7-b794-e0e7bb4eba28@nwslsoccer.com
 SUMMARY:Angel City vs Spirit
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270212T030000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-angel-city-fc-2
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ba300c82-4f5a-4922-81af-94964c375dd7@nwslsoccer.com
 SUMMARY:Angel City vs Royals
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270221T040000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-angel-city-fc-2027-02
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:09906e25-bf3b-47d3-9e31-0edec6cd6702@nwslsoccer.com
 SUMMARY:Angel City @ Reign
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270315T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-seattle-reign-fc-20
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7900b56e-4dd7-4ca7-964d-f16e9005a415@nwslsoccer.com
 SUMMARY:Angel City vs Bay FC
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270321T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-angel-city-fc-2027-03-20
@@ -51,7 +51,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:927365a1-d22e-47fe-acb5-1d519d0c96ac@nwslsoccer.com
 SUMMARY:Angel City vs Pride
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270329T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-angel-city-fc-20
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:53ec9f04-f4fb-404f-93b8-525f88b481a3@nwslsoccer.com
 SUMMARY:Angel City vs Stars
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270404T220000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-angel-city-fc-20
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2c066214-39b8-46c4-9a99-929d2706f3fd@nwslsoccer.com
 SUMMARY:Angel City @ Racing
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270410T183000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-racing-louisville-f
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:52ed4691-ce6f-4e8b-a7e6-b9690e264d84@nwslsoccer.com
 SUMMARY:Angel City vs Legacy
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270501T023000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-angel-city-fc-20
@@ -95,7 +95,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:190c9577-9e9c-4f40-8ab9-219b8e640dcb@nwslsoccer.com
 SUMMARY:Angel City vs Summit
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270506T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-angel-city-fc-20
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ef57e718-e50a-48b9-b794-1dfe73156770@nwslsoccer.com
 SUMMARY:Angel City @ Thorns
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270509T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-portland-thorns-fc-
@@ -117,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8d16d5e7-339c-4c65-ab95-9313607c4244@nwslsoccer.com
 SUMMARY:Angel City @ Royals
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270515T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-utah-royals-2027-05
@@ -128,7 +128,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed77b877-2aba-40ea-aef3-6583347b9b5c@nwslsoccer.com
 SUMMARY:Angel City @ Bay FC
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270520T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-bay-fc-2027-05-19
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:587fa65d-27b9-4344-84db-ce955b6469f2@nwslsoccer.com
 SUMMARY:Angel City vs Current
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270523T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-angel-city-fc
@@ -149,7 +149,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1b584a09-39e6-4ffb-a08c-1283eb1d2a7f@nwslsoccer.com
 SUMMARY:Angel City @ Spirit
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270529T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-washington-spirit-2
@@ -160,7 +160,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eaf1b7de-56d3-43fa-bca9-7dfa6c1c6875@nwslsoccer.com
 SUMMARY:Angel City vs Reign
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270606T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-angel-city-fc-20
@@ -171,7 +171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eb13317c-3477-4689-95af-612302012336@nwslsoccer.com
 SUMMARY:Angel City @ Dash
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270731T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-houston-dash-2027-0
@@ -182,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:266e8f65-ba21-4a0e-9e72-8431d52d2474@nwslsoccer.com
 SUMMARY:Angel City vs Thorns
-DTSTAMP:20261216T154052Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270807T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-angel-city-fc-
@@ -193,7 +193,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:420e1710-e88e-44b9-9da9-c162e4794096@nwslsoccer.com
 SUMMARY:Angel City @ Stars
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270811T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-chicago-stars-fc-20
@@ -204,7 +204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eeccd443-0882-4498-a04a-0e5e7a1f10d7@nwslsoccer.com
 SUMMARY:Angel City vs Gotham
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270814T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-angel-city-fc-2027-08-1
@@ -215,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3a5aa501-2423-418d-9a3d-46dd8f2ac18e@nwslsoccer.com
 SUMMARY:Angel City @ Legacy
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270820T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-boston-legacy-fc-20
@@ -226,7 +226,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:98b212ea-65b7-46e2-b520-a51b545a6584@nwslsoccer.com
 SUMMARY:Angel City vs Wave
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270830T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-angel-city-fc-2
@@ -237,7 +237,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b2e01758-eadc-4106-acc4-268e1144e929@nwslsoccer.com
 SUMMARY:Angel City @ Current
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270904T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-kansas-city-current
@@ -248,7 +248,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ad2a5eaa-7485-4ffb-b59d-1ae000a4a264@nwslsoccer.com
 SUMMARY:Angel City vs Courage
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270908T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-angel-city
@@ -259,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2ae59466-1018-45db-b013-dae26eda8849@nwslsoccer.com
 SUMMARY:Angel City @ Summit
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270912T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-denver-summit-fc-20
@@ -270,7 +270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ef63ee44-5072-49fa-b184-0ed7d7fbcb57@nwslsoccer.com
 SUMMARY:Angel City @ Pride
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270919T220000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-orlando-pride-sc-20
@@ -281,7 +281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:02562773-d6c8-4056-b02d-12a7c360247f@nwslsoccer.com
 SUMMARY:Angel City @ Gotham
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20270926T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-gotham-fc-2027-09-2
@@ -292,7 +292,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1e05f4d5-5033-4c17-b541-d8c030a2a94d@nwslsoccer.com
 SUMMARY:Angel City vs Dash
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20271003T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-angel-city-fc-2027-1
@@ -303,7 +303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1c1f0e59-468d-449f-a80d-44475abfb51c@nwslsoccer.com
 SUMMARY:Angel City @ Courage
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20271016T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-north-carolina-cour
@@ -314,7 +314,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e21e70d1-e789-4090-87e3-e2648b30a4b9@nwslsoccer.com
 SUMMARY:Angel City @ Wave
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20271023T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-san-diego-wave-fc-2
@@ -325,7 +325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:91e7d290-4feb-494d-9d12-33dc0eabd857@nwslsoccer.com
 SUMMARY:Angel City vs Racing
-DTSTAMP:20261216T154053Z
+DTSTAMP:20261217T111747Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-angel-city-f
