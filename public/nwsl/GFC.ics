@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:d1dccafe-7d91-4210-a35a-f396cfa34885@nwslsoccer.com
 SUMMARY:Gotham @ Wave
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270213T030000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-san-diego-wave-fc-2027-
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d47fbead-991d-470a-8432-fa9368b147e1@nwslsoccer.com
 SUMMARY:Gotham vs Courage
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270220T233000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-gotham-fc-
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1778fe7a-01a7-42f4-92bf-58350e167f96@nwslsoccer.com
 SUMMARY:Gotham @ Spirit
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270313T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-washington-spirit-2027-
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3ab645d0-701d-4ab8-9464-0387012d1214@nwslsoccer.com
 SUMMARY:Gotham vs Wave
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270321T163000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-gotham-fc-2027-
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b83dc431-775c-428b-b4cd-4fe55f6a8f32@nwslsoccer.com
 SUMMARY:Gotham @ Dash
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270327T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-houston-dash-2027-03-26
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9732511e-1994-4bb3-987c-98bb3eabd688@nwslsoccer.com
 SUMMARY:Gotham @ Courage
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270331T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-north-carolina-courage-
@@ -73,7 +73,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f84b10df-0024-4e14-a7d7-6fe22c1a9ea1@nwslsoccer.com
 SUMMARY:Gotham vs Legacy
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270403T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-gotham-fc-2027-0
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5bf2bd4c-e830-496f-b7d5-b44aebbe86ab@nwslsoccer.com
 SUMMARY:Gotham vs Royals
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270410T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-gotham-fc-2027-04-10
@@ -94,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:50bef62f-b11a-4c52-8cb9-8918f1a4554b@nwslsoccer.com
 SUMMARY:Gotham vs Reign
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270502T163000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-gotham-fc-2027-0
@@ -105,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:370c19c5-038f-4a87-82a2-05682139e9fe@nwslsoccer.com
 SUMMARY:Gotham vs Dash
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270505T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-gotham-fc-2027-05-05
@@ -115,7 +115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2d2c5673-515f-4823-9fa3-1613dd6e1e80@nwslsoccer.com
 SUMMARY:Gotham @ Legacy
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270508T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-boston-legacy-fc-2027-0
@@ -126,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aad833fe-90bf-4603-b107-c736416d5ab9@nwslsoccer.com
 SUMMARY:Gotham @ Racing
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270514T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-racing-louisville-fc-20
@@ -137,7 +137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6c3a292b-fd9a-4e79-a8ce-6f525c9fe240@nwslsoccer.com
 SUMMARY:Gotham vs Stars
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270518T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-gotham-fc-2027-0
@@ -148,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2a298d94-902b-4b4c-9bdf-1fab867f5490@nwslsoccer.com
 SUMMARY:Gotham vs Summit
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270522T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-gotham-fc-2027-0
@@ -159,7 +159,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:97922159-ce84-4196-a7e5-06bcb5dadcb0@nwslsoccer.com
 SUMMARY:Gotham @ Royals
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270529T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-utah-royals-2027-05-28
@@ -169,7 +169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:525825c8-f8af-4d18-a3c2-6994ddea757e@nwslsoccer.com
 SUMMARY:Gotham @ Pride
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270602T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-orlando-pride-sc-2027-0
@@ -180,7 +180,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d877baba-7ab6-4efb-89d8-ce60ee2e4c2c@nwslsoccer.com
 SUMMARY:Gotham vs Thorns
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270605T160000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-gotham-fc-2027
@@ -191,7 +191,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eb3575cb-29a2-4271-86ab-dcf7d88a4eb7@nwslsoccer.com
 SUMMARY:Gotham @ Bay FC
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270731T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-bay-fc-2027-07-30
@@ -201,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:663a9320-87cf-4ac4-b69e-ffb6b2d71ceb@nwslsoccer.com
 SUMMARY:Gotham @ Summit
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270807T180000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ABC\, ESPN+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-denver-summit-fc-2027-0
@@ -212,7 +212,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eeccd443-0882-4498-a04a-0e5e7a1f10d7@nwslsoccer.com
 SUMMARY:Gotham @ Angel City
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270814T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-angel-city-fc-2027-08-1
@@ -223,7 +223,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed29daa8-4906-4053-965f-10425a9b6773@nwslsoccer.com
 SUMMARY:Gotham vs Spirit
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270821T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-gotham-fc-2027-
@@ -234,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:29b6eff6-bcd9-4b75-a4f5-7a416b10e251@nwslsoccer.com
 SUMMARY:Gotham vs Current
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270829T180000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-gotham-fc-202
@@ -245,7 +245,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7399f635-b226-4ef3-9fc1-c81b02061919@nwslsoccer.com
 SUMMARY:Gotham @ Stars
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270905T180000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-chicago-stars-fc-2027-0
@@ -256,7 +256,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0a6a9efd-c76b-47ed-80d1-fa61f8b0950a@nwslsoccer.com
 SUMMARY:Gotham @ Thorns
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270912T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-portland-thorns-fc-2027
@@ -267,7 +267,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2da0d02f-5ef6-411a-8636-179dfee25b57@nwslsoccer.com
 SUMMARY:Gotham @ Reign
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270919T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-seattle-reign-fc-2027-0
@@ -278,7 +278,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:02562773-d6c8-4056-b02d-12a7c360247f@nwslsoccer.com
 SUMMARY:Gotham vs Angel City
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20270926T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-gotham-fc-2027-09-2
@@ -289,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:48450d10-40aa-43e4-bb62-b8deb8f5c99c@nwslsoccer.com
 SUMMARY:Gotham vs Racing
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20271003T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-gotham-fc-20
@@ -300,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:27e4e39b-85d6-46b9-8bf5-4ce2a7f7cfe2@nwslsoccer.com
 SUMMARY:Gotham vs Pride
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20271017T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-gotham-fc-2027-1
@@ -311,7 +311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1541dd58-6dd6-4484-9259-75fb9a2eab5c@nwslsoccer.com
 SUMMARY:Gotham @ Current
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20271023T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-kansas-city-current-202
@@ -322,7 +322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c8f91267-eae9-4998-9316-274a01ca662e@nwslsoccer.com
 SUMMARY:Gotham vs Bay FC
-DTSTAMP:20261217T111751Z
+DTSTAMP:20261218T105106Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-gotham-fc-2027-10-31

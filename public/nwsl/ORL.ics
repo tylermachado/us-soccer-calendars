@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:565b6ff7-82be-4675-8ab3-103ac8cb52ef@nwslsoccer.com
 SUMMARY:Pride vs Reign
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270213T233000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-orlando-pride-sc
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e1e699fc-9351-4bfc-ba56-853db331f886@nwslsoccer.com
 SUMMARY:Pride vs Legacy
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270220T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-orlando-pride-sc
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:50e59668-8dde-4362-a475-9f293c3bd583@nwslsoccer.com
 SUMMARY:Pride @ Current
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270313T173000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ABC\, ESPN+
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-kansas-city-curr
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:204f7f71-b1f5-4b7a-a855-ff738c3bb45b@nwslsoccer.com
 SUMMARY:Pride vs Dash
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270319T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-orlando-pride-sc-202
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:927365a1-d22e-47fe-acb5-1d519d0c96ac@nwslsoccer.com
 SUMMARY:Pride @ Angel City
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270329T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-angel-city-fc-20
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:81726027-ce5a-4b71-82fb-7db6f51baf2b@nwslsoccer.com
 SUMMARY:Pride vs Courage
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270403T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-orlando-pr
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:199ba37e-155c-4f5c-91bf-d078d2d19c8c@nwslsoccer.com
 SUMMARY:Pride @ Bay FC
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270411T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-bay-fc-2027-04-1
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:da496672-d1d7-4799-8eb9-5ba4f2f6cdb9@nwslsoccer.com
 SUMMARY:Pride @ Royals
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270502T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-utah-royals-2027
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a4292fb2-c884-4aa3-9246-fb8e66c0d25d@nwslsoccer.com
 SUMMARY:Pride vs Spirit
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270508T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-orlando-pride-s
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5339cdb4-8391-44de-acf3-29618e9aba2f@nwslsoccer.com
 SUMMARY:Pride vs Stars
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270514T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-orlando-pride-sc
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:67f3c452-a845-4e83-a8af-71465f25bf88@nwslsoccer.com
 SUMMARY:Pride vs Thorns
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270521T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-orlando-pride-
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c0ddd642-198e-4ecf-b71a-6f91bd88a3ad@nwslsoccer.com
 SUMMARY:Pride @ Racing
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270530T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-racing-louisvill
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:525825c8-f8af-4d18-a3c2-6994ddea757e@nwslsoccer.com
 SUMMARY:Pride vs Gotham
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270602T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-orlando-pride-sc-2027-0
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:74a62db4-fa06-4766-afe1-2fc60032a52e@nwslsoccer.com
 SUMMARY:Pride @ Stars
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270606T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-chicago-stars-fc
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:67cc1c9f-60ce-434c-9dca-ecd1ba14fcd9@nwslsoccer.com
 SUMMARY:Pride @ Thorns
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270731T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-portland-thorns-
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f1f9d864-19d5-4b84-bdb3-561d2df4ef82@nwslsoccer.com
 SUMMARY:Pride @ Wave
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270807T023000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-san-diego-wave-f
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0435c6d9-20b6-4cdf-a2b1-4bdca92b99a5@nwslsoccer.com
 SUMMARY:Pride vs Racing
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270815T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-orlando-prid
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:54ec2ccf-235d-4da6-98ec-8122f3dc2d2c@nwslsoccer.com
 SUMMARY:Pride @ Courage
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270818T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-north-carolina-c
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8f0fd1aa-1c47-4953-84bb-ee143971f7d8@nwslsoccer.com
 SUMMARY:Pride vs Summit
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270822T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-orlando-pride-sc
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c2b60811-5823-4985-bf9f-96686e683d05@nwslsoccer.com
 SUMMARY:Pride @ Spirit
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270829T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-washington-spiri
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7aec1d5d-0efe-48fd-9d1c-e5057983bc53@nwslsoccer.com
 SUMMARY:Pride vs Royals
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270901T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-orlando-pride-sc-2027
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:33f7fdb5-b67b-430f-a0fb-fae4eafe94fb@nwslsoccer.com
 SUMMARY:Pride vs Bay FC
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270905T220000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-orlando-pride-sc-2027-09-0
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8b286b20-6a63-4317-8988-3bd5d34a3985@nwslsoccer.com
 SUMMARY:Pride @ Dash
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270911T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-houston-dash-202
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c69079cb-7da1-47c7-ab06-e27a08f1e1df@nwslsoccer.com
 SUMMARY:Pride @ Legacy
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270915T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-boston-legacy-fc
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ef63ee44-5072-49fa-b184-0ed7d7fbcb57@nwslsoccer.com
 SUMMARY:Pride vs Angel City
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270919T220000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-orlando-pride-sc-20
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:87257708-0c83-4bfb-a009-e5b8157f451d@nwslsoccer.com
 SUMMARY:Pride vs Current
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20270924T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-orlando-pride
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9027de6c-31f1-4b36-bc3e-40033a9f91ac@nwslsoccer.com
 SUMMARY:Pride @ Summit
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20271002T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-denver-summit-fc
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:27e4e39b-85d6-46b9-8bf5-4ce2a7f7cfe2@nwslsoccer.com
 SUMMARY:Pride @ Gotham
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20271017T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-gotham-fc-2027-1
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:581fc8d2-872a-4baf-b052-4cee4a15aea5@nwslsoccer.com
 SUMMARY:Pride @ Reign
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20271024T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-seattle-reign-fc
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2f2059b1-d51a-41ec-affa-0986f4cc94d2@nwslsoccer.com
 SUMMARY:Pride vs Wave
-DTSTAMP:20261217T111757Z
+DTSTAMP:20261218T105112Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-orlando-pride-s
