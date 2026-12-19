@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ae4b77f3-1177-49a7-b794-e0e7bb4eba28@nwslsoccer.com
 SUMMARY:Spirit @ Angel City
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270212T030000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-angel-city-fc-2
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b2c14d4b-8228-4073-aa8f-41b840b43f26@nwslsoccer.com
 SUMMARY:Spirit @ Reign
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270221T014500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-seattle-reign-f
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1778fe7a-01a7-42f4-92bf-58350e167f96@nwslsoccer.com
 SUMMARY:Spirit vs Gotham
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270313T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-washington-spirit-2027-
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:94cb3af9-4a48-40e6-890c-fe6581eb6b86@nwslsoccer.com
 SUMMARY:Spirit @ Racing
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270320T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-racing-louisvil
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:90438e50-8006-4535-9042-c334572827c7@nwslsoccer.com
 SUMMARY:Spirit vs Bay FC
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270327T160000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN2\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-washington-spirit-2027-03-
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6cfb9bd5-8b32-436d-b189-cc6d8699f484@nwslsoccer.com
 SUMMARY:Spirit vs Royals
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270331T220000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-washington-spirit-202
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed553fb0-b8ed-4782-91d3-4423b78d36e7@nwslsoccer.com
 SUMMARY:Spirit @ Thorns
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270404T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-portland-thorns
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:af8e07c3-7363-4217-aef6-f2863ef043b1@nwslsoccer.com
 SUMMARY:Spirit @ Summit
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270411T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-denver-summit-f
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bdea28a6-8116-44cb-ba37-02f0f41db05c@nwslsoccer.com
 SUMMARY:Spirit vs Stars
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270501T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-washington-spiri
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1ededfe8-092d-40a0-a1f4-d9d68826b148@nwslsoccer.com
 SUMMARY:Spirit @ Royals
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270505T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-utah-royals-202
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:a4292fb2-c884-4aa3-9246-fb8e66c0d25d@nwslsoccer.com
 SUMMARY:Spirit @ Pride
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270508T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-orlando-pride-s
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fc662a7a-066d-46cc-85c7-a97e43c85283@nwslsoccer.com
 SUMMARY:Spirit vs Current
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270515T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-washington-sp
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c3f093ad-ada1-48f5-99c3-e8632411788c@nwslsoccer.com
 SUMMARY:Spirit vs Racing
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270520T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-washington-s
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:47eb7ce7-b5fe-4a47-81ce-3476b3c75c8d@nwslsoccer.com
 SUMMARY:Spirit @ Legacy
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270523T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-boston-legacy-f
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1b584a09-39e6-4ffb-a08c-1283eb1d2a7f@nwslsoccer.com
 SUMMARY:Spirit vs Angel City
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270529T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-washington-spirit-2
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0565827d-3f82-44ae-ab2e-cc83d9473e4b@nwslsoccer.com
 SUMMARY:Spirit @ Stars
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270603T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-chicago-stars-f
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ab742196-3042-43f3-bafc-7323348e8eb3@nwslsoccer.com
 SUMMARY:Spirit vs Dash
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270606T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-washington-spirit-20
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d8bc3fb6-9ccd-4ee5-97f7-43a794910e17@nwslsoccer.com
 SUMMARY:Spirit vs Summit
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270731T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-washington-spiri
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d839aebd-111d-4a99-a136-ed371cc25aec@nwslsoccer.com
 SUMMARY:Spirit @ Current
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270807T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-kansas-city-cur
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:eec29209-3349-4c0f-8575-65ec801a2977@nwslsoccer.com
 SUMMARY:Spirit vs Courage
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270814T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-washington
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ed29daa8-4906-4053-965f-10425a9b6773@nwslsoccer.com
 SUMMARY:Spirit @ Gotham
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270821T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-gotham-fc-2027-
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c2b60811-5823-4985-bf9f-96686e683d05@nwslsoccer.com
 SUMMARY:Spirit vs Pride
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270829T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-washington-spiri
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8e5a6a1c-c83f-4023-8943-3b5ce8d9c80f@nwslsoccer.com
 SUMMARY:Spirit vs Thorns
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270905T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-washington-spi
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dd23d8fe-779e-4f4a-8542-d8fef6d67bcd@nwslsoccer.com
 SUMMARY:Spirit @ Wave
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270913T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-san-diego-wave-
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9642d7a1-fc54-4b8e-93d7-83fab9eb2666@nwslsoccer.com
 SUMMARY:Spirit @ Courage
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270919T193000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-north-carolina-
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5731c2da-3d9e-4e68-a3d5-f2f03923e537@nwslsoccer.com
 SUMMARY:Spirit vs Reign
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20270925T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-washington-spiri
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:847ea7c1-909a-43ec-8d6f-63d9753f24e0@nwslsoccer.com
 SUMMARY:Spirit @ Bay FC
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20271003T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-bay-fc-2027-10-
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1d68b9eb-3ae6-48d3-b8f0-85dd90694f94@nwslsoccer.com
 SUMMARY:Spirit vs Wave
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20271016T163000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-washington-spir
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f305cde1-f6d4-47f3-ae26-d1963a2ee703@nwslsoccer.com
 SUMMARY:Spirit vs Legacy
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20271023T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-washington-spiri
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6f8054bd-67b3-431d-93b8-117b631b1a73@nwslsoccer.com
 SUMMARY:Spirit @ Dash
-DTSTAMP:20261218T105118Z
+DTSTAMP:20261219T102206Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-houston-dash-20

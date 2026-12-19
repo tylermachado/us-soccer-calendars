@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:679a9b82-aae6-48e0-9351-2ac7a7c737f2@nwslsoccer.com
 SUMMARY:Summit @ Courage
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270213T200000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-north-carolina-c
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9325fe00-285a-438f-a0d4-f5ef41f0b0c8@nwslsoccer.com
 SUMMARY:Summit @ Bay FC
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270221T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-bay-fc-2027-02-2
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e6400615-da12-480b-b90e-07983c0db79d@nwslsoccer.com
 SUMMARY:Summit vs Stars
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270314T014500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/chicago-stars-fc-at-denver-summit-fc
@@ -41,7 +41,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cb0fe687-7dce-437c-bb6a-7b6edfa2e76a@nwslsoccer.com
 SUMMARY:Summit @ Current
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270320T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-kansas-city-curr
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fbff61a2-dec5-4a94-af5a-437743f35b61@nwslsoccer.com
 SUMMARY:Summit vs Courage
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270327T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/north-carolina-courage-at-denver-sum
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:73631b0e-4c9e-4dac-bb3f-f66adcc4c25a@nwslsoccer.com
 SUMMARY:Summit @ Reign
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270405T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-seattle-reign-fc
@@ -74,7 +74,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:af8e07c3-7363-4217-aef6-f2863ef043b1@nwslsoccer.com
 SUMMARY:Summit vs Spirit
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270411T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/washington-spirit-at-denver-summit-f
@@ -85,7 +85,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:648bd46b-d33a-4bb6-8b56-dba93b19b6ae@nwslsoccer.com
 SUMMARY:Summit @ Wave
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270501T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-san-diego-wave-f
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:190c9577-9e9c-4f40-8ab9-219b8e640dcb@nwslsoccer.com
 SUMMARY:Summit @ Angel City
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270506T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-angel-city-fc-20
@@ -107,7 +107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9ce27dde-bcb9-478b-9350-e0729ef0989d@nwslsoccer.com
 SUMMARY:Summit vs Racing
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270509T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/racing-louisville-fc-at-denver-summi
@@ -118,7 +118,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:486318a0-cb23-499c-abf7-0b034ac0daee@nwslsoccer.com
 SUMMARY:Summit vs Reign
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270516T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/seattle-reign-fc-at-denver-summit-fc
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2a298d94-902b-4b4c-9bdf-1fab867f5490@nwslsoccer.com
 SUMMARY:Summit @ Gotham
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270522T000000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-gotham-fc-2027-0
@@ -140,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5942109f-9a07-401e-85a3-36a482d595b2@nwslsoccer.com
 SUMMARY:Summit vs Wave
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270530T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/san-diego-wave-fc-at-denver-summit-f
@@ -151,7 +151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:57c9dbd9-9d19-498f-96cd-c5c61c612751@nwslsoccer.com
 SUMMARY:Summit vs Thorns
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270602T013000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/portland-thorns-fc-at-denver-summit-
@@ -162,7 +162,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:455cf334-5b9a-43e4-b83d-809cf812057e@nwslsoccer.com
 SUMMARY:Summit vs Legacy
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270605T020000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Prime Video
 URL:https://www.nwslsoccer.com/matches/boston-legacy-fc-at-denver-summit-fc
@@ -173,7 +173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d8bc3fb6-9ccd-4ee5-97f7-43a794910e17@nwslsoccer.com
 SUMMARY:Summit @ Spirit
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270731T170000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-washington-spiri
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:663a9320-87cf-4ac4-b69e-ffb6b2d71ceb@nwslsoccer.com
 SUMMARY:Summit vs Gotham
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270807T180000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ABC\, ESPN+
 URL:https://www.nwslsoccer.com/matches/gotham-fc-at-denver-summit-fc-2027-0
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:457d94ac-7284-4c56-925f-7be6f6b55e84@nwslsoccer.com
 SUMMARY:Summit vs Current
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270814T180000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS\, Paramount+
 URL:https://www.nwslsoccer.com/matches/kansas-city-current-at-denver-summit
@@ -206,7 +206,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e65a3045-12c1-41bf-befe-14640ae0a559@nwslsoccer.com
 SUMMARY:Summit vs Bay FC
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270819T013000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/bay-fc-at-denver-summit-fc-2027-08-1
@@ -217,7 +217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8f0fd1aa-1c47-4953-84bb-ee143971f7d8@nwslsoccer.com
 SUMMARY:Summit @ Pride
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270822T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-orlando-pride-sc
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:85ca0ab9-4179-4ae3-961d-b46cf03a4218@nwslsoccer.com
 SUMMARY:Summit @ Royals
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270829T010000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-utah-royals-2027
@@ -239,7 +239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f6fec159-bed7-4b71-9ec3-7ddf77e74ae0@nwslsoccer.com
 SUMMARY:Summit vs Dash
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270905T004500Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/houston-dash-at-denver-summit-fc-202
@@ -250,7 +250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:58155bfd-b918-4111-8050-00812b81f117@nwslsoccer.com
 SUMMARY:Summit @ Racing
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270908T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: CBS Sports
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-racing-louisvill
@@ -261,7 +261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2ae59466-1018-45db-b013-dae26eda8849@nwslsoccer.com
 SUMMARY:Summit vs Angel City
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270912T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/angel-city-fc-at-denver-summit-fc-20
@@ -272,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8cc9293e-fb8e-46b0-98b8-4ff750fdea5e@nwslsoccer.com
 SUMMARY:Summit @ Legacy
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270919T173000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-boston-legacy-fc
@@ -283,7 +283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c51c089b-3267-447e-97f6-f2c53ab2613b@nwslsoccer.com
 SUMMARY:Summit @ Stars
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20270926T230000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: Roku Channel
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-chicago-stars-fc
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9027de6c-31f1-4b36-bc3e-40033a9f91ac@nwslsoccer.com
 SUMMARY:Summit vs Pride
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20271002T223000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ION
 URL:https://www.nwslsoccer.com/matches/orlando-pride-sc-at-denver-summit-fc
@@ -305,7 +305,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:96eccb90-5906-4e53-b15c-d34813bb53e4@nwslsoccer.com
 SUMMARY:Summit @ Dash
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20271016T003000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: NWSL+
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-houston-dash-202
@@ -316,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3ef4496f-abab-488d-81dc-1efb4bfae499@nwslsoccer.com
 SUMMARY:Summit @ Thorns
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20271024T210000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/denver-summit-fc-at-portland-thorns-
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0cce9a44-b15f-4d4e-b8a7-7012c67f9531@nwslsoccer.com
 SUMMARY:Summit vs Royals
-DTSTAMP:20261218T105105Z
+DTSTAMP:20261219T102155Z
 DTSTART:20271031T190000Z
 DESCRIPTION:🏆 NWSL\n📺 Watch: ESPN\, ESPN+\, ESPN Deportes
 URL:https://www.nwslsoccer.com/matches/utah-royals-at-denver-summit-fc-2027
