@@ -8,7 +8,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:bvmq7li48pldeo9gv1dp1icr8@ussoccer.com
 SUMMARY:USWNT vs Panama
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270113T030000Z
 DESCRIPTION:🏆 International Friendly\n📺 Watch: TNT\, truTV\, HBO Max\, Univ
 	erso\, Peacock\, FDP\, Westwood One Sports
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lt1b68ttq2ztflpscunl5k44@ussoccer.com
 SUMMARY:USWNT vs Canada
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270228T190000Z
 DESCRIPTION:🏆 HerLENS Cup\n📺 Watch: TBS\, truTV\, HBO Max\, Telemundo\, Uni
 	verso\, Peacock\, FDP\, Westwood One Sports
@@ -33,7 +33,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:n54h3ds62hzaerkmprzt79qs@ussoccer.com
 SUMMARY:USWNT vs Korea Republic
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270304T000000Z
 DESCRIPTION:🏆 HerLENS Cup\n📺 Watch: TNT\, truTV\, HBO Max\, Universo\, Peac
 	ock\, FDP\, Westwood One Sports
@@ -46,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nrde23al5nf6dwsy7fq72uj8@ussoccer.com
 SUMMARY:USWNT vs Japan
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270306T203000Z
 DESCRIPTION:🏆 HerLENS Cup\n📺 Watch: TBS\, truTV\, HBO Max\, Telemundo\, Uni
 	verso\, Peacock\, FDP\, Westwood One Sports
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:477tkphs5k14iklx7kzl61wr8@ussoccer.com
 SUMMARY:USWNT vs Nigeria
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270418T193000Z
 DESCRIPTION:🏆 International Friendly
 URL:https://www.ussoccer.com/competitions/international-match/matches/unite
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:47nc0rm38r4b0qkuxozgzboyc@ussoccer.com
 SUMMARY:USWNT vs Nigeria
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270422T020000Z
 DESCRIPTION:🏆 International Friendly
 URL:https://www.ussoccer.com/competitions/international-match/matches/unite
@@ -82,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:47xoyfwjru3br9jaw7nwjmo0k@ussoccer.com
 SUMMARY:USWNT vs Uruguay
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270424T193000Z
 DESCRIPTION:🏆 International Friendly
 URL:https://www.ussoccer.com/competitions/international-match/matches/unite
@@ -94,7 +94,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ecqqlzhbl4zsdttfxhozleln8@ussoccer.com
 SUMMARY:USWNT vs Philippines
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270629T000000Z
 DESCRIPTION:🏆 FIFA Women's World Cup
 URL:https://www.ussoccer.com/competitions/fifa-world-cup-2027/matches/unite
@@ -105,7 +105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1uzomxg9lh36k89eifuz8htzo@ussoccer.com
 SUMMARY:USWNT vs Republic of Ireland
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270704T190000Z
 DESCRIPTION:🏆 FIFA Women's World Cup
 URL:https://www.ussoccer.com/competitions/fifa-world-cup-2027/matches/unite
@@ -117,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6bhwt8jrquzqok7uw4td7jzmc@ussoccer.com
 SUMMARY:USWNT @ Sweden
-DTSTAMP:20270101T131551Z
+DTSTAMP:20270102T114838Z
 DTSTART:20270709T000000Z
 DESCRIPTION:🏆 FIFA Women's World Cup
 URL:https://www.ussoccer.com/competitions/fifa-world-cup-2027/matches/unite
